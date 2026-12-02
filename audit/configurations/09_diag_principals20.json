@@ -1,0 +1,195 @@
+{
+  "schema_version": "toy-open-co-audit-1",
+  "treaty_parties": [
+    {
+      "id": "party-a"
+    },
+    {
+      "id": "party-b"
+    }
+  ],
+  "principals": [
+    {
+      "id": "operator-a",
+      "party": "party-a"
+    },
+    {
+      "id": "approver-a",
+      "party": "party-a"
+    },
+    {
+      "id": "approver-b",
+      "party": "party-b"
+    },
+    {
+      "id": "auditor-b",
+      "party": "party-b"
+    },
+    {
+      "id": "approver-a-01",
+      "party": "party-a"
+    },
+    {
+      "id": "approver-b-02",
+      "party": "party-b"
+    },
+    {
+      "id": "approver-a-03",
+      "party": "party-a"
+    },
+    {
+      "id": "approver-b-04",
+      "party": "party-b"
+    },
+    {
+      "id": "approver-a-05",
+      "party": "party-a"
+    },
+    {
+      "id": "approver-b-06",
+      "party": "party-b"
+    },
+    {
+      "id": "approver-a-07",
+      "party": "party-a"
+    },
+    {
+      "id": "approver-b-08",
+      "party": "party-b"
+    },
+    {
+      "id": "approver-a-09",
+      "party": "party-a"
+    },
+    {
+      "id": "approver-b-10",
+      "party": "party-b"
+    },
+    {
+      "id": "approver-a-11",
+      "party": "party-a"
+    },
+    {
+      "id": "approver-b-12",
+      "party": "party-b"
+    },
+    {
+      "id": "approver-a-13",
+      "party": "party-a"
+    },
+    {
+      "id": "approver-b-14",
+      "party": "party-b"
+    },
+    {
+      "id": "approver-a-15",
+      "party": "party-a"
+    },
+    {
+      "id": "approver-b-16",
+      "party": "party-b"
+    }
+  ],
+  "facility": {
+    "id": "facility-a",
+    "owner": "party-a",
+    "gpu_capacity": 16
+  },
+  "access": {
+    "operators": [
+      "operator-a"
+    ],
+    "approvers": [
+      "approver-a",
+      "approver-b",
+      "approver-a-01",
+      "approver-b-02",
+      "approver-a-03",
+      "approver-b-04",
+      "approver-a-05",
+      "approver-b-06",
+      "approver-a-07",
+      "approver-b-08",
+      "approver-a-09",
+      "approver-b-10",
+      "approver-a-11",
+      "approver-b-12",
+      "approver-a-13",
+      "approver-b-14",
+      "approver-a-15",
+      "approver-b-16"
+    ],
+    "auditors": [
+      "auditor-b"
+    ]
+  },
+  "software_images": [
+    {
+      "id": "image-1",
+      "approved": true
+    },
+    {
+      "id": "image-2",
+      "approved": true
+    }
+  ],
+  "models": [
+    {
+      "id": "model-1",
+      "approved": true
+    }
+  ],
+  "configurations": [
+    {
+      "id": "c1",
+      "training_run": "t1",
+      "image": "image-1",
+      "model": "model-1",
+      "gpu_count": 8
+    },
+    {
+      "id": "c2",
+      "training_run": "t1",
+      "image": "image-2",
+      "model": "model-1",
+      "gpu_count": 8
+    }
+  ],
+  "training_runs": [
+    {
+      "id": "t1",
+      "owner": "party-a",
+      "current_configuration": "c1",
+      "status": "declared"
+    }
+  ],
+  "approvals": [
+    {
+      "id": "a1",
+      "training_run": "t1",
+      "issuer": "approver-a",
+      "configuration": "c1",
+      "approved": true
+    },
+    {
+      "id": "a2",
+      "training_run": "t1",
+      "issuer": "approver-b",
+      "configuration": "c1",
+      "approved": true
+    }
+  ],
+  "rulesets": [
+    {
+      "facility": "facility-a",
+      "required_parties": [
+        "party-a",
+        "party-b"
+      ],
+      "require_fresh_approval": true
+    }
+  ],
+  "bounds": {
+    "approvals": 4
+  }
+}

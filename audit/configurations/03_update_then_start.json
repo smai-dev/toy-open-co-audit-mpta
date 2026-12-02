@@ -1,0 +1,115 @@
+{
+  "schema_version": "toy-open-co-audit-1",
+  "treaty_parties": [
+    {
+      "id": "party-a"
+    },
+    {
+      "id": "party-b"
+    }
+  ],
+  "principals": [
+    {
+      "id": "operator-a",
+      "party": "party-a"
+    },
+    {
+      "id": "approver-a",
+      "party": "party-a"
+    },
+    {
+      "id": "approver-b",
+      "party": "party-b"
+    },
+    {
+      "id": "auditor-b",
+      "party": "party-b"
+    }
+  ],
+  "facility": {
+    "id": "facility-a",
+    "owner": "party-a",
+    "gpu_capacity": 16
+  },
+  "access": {
+    "operators": [
+      "operator-a"
+    ],
+    "approvers": [
+      "approver-a",
+      "approver-b"
+    ],
+    "auditors": [
+      "auditor-b"
+    ]
+  },
+  "software_images": [
+    {
+      "id": "image-1",
+      "approved": true
+    },
+    {
+      "id": "image-2",
+      "approved": true
+    }
+  ],
+  "models": [
+    {
+      "id": "model-1",
+      "approved": true
+    }
+  ],
+  "configurations": [
+    {
+      "id": "c1",
+      "training_run": "t1",
+      "image": "image-1",
+      "model": "model-1",
+      "gpu_count": 8
+    },
+    {
+      "id": "c2",
+      "training_run": "t1",
+      "image": "image-2",
+      "model": "model-1",
+      "gpu_count": 8
+    }
+  ],
+  "training_runs": [
+    {
+      "id": "t1",
+      "owner": "party-a",
+      "current_configuration": "c1",
+      "status": "declared"
+    }
+  ],
+  "approvals": [
+    {
+      "id": "a1",
+      "training_run": "t1",
+      "issuer": "approver-a",
+      "configuration": "c1",
+      "approved": true
+    },
+    {
+      "id": "a2",
+      "training_run": "t1",
+      "issuer": "approver-b",
+      "configuration": "c1",
+      "approved": true
+    }
+  ],
+  "rulesets": [
+    {
+      "facility": "facility-a",
+      "required_parties": [
+        "party-a",
+        "party-b"
+      ],
+      "require_fresh_approval": false
+    }
+  ],
+  "bounds": {
+    "approvals": 4
+  }
+}

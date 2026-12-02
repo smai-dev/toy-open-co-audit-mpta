@@ -1,0 +1,353 @@
+{
+  "schema_version": "toy-open-co-audit-1",
+  "treaty_parties": [
+    {
+      "id": "party-a"
+    },
+    {
+      "id": "party-b"
+    }
+  ],
+  "principals": [
+    {
+      "id": "operator-a",
+      "party": "party-a"
+    },
+    {
+      "id": "approver-a",
+      "party": "party-a"
+    },
+    {
+      "id": "approver-b",
+      "party": "party-b"
+    },
+    {
+      "id": "auditor-b",
+      "party": "party-b"
+    }
+  ],
+  "facility": {
+    "id": "facility-a",
+    "owner": "party-a",
+    "gpu_capacity": 16
+  },
+  "access": {
+    "operators": [
+      "operator-a"
+    ],
+    "approvers": [
+      "approver-a",
+      "approver-b"
+    ],
+    "auditors": [
+      "auditor-b"
+    ]
+  },
+  "software_images": [
+    {
+      "id": "image-1",
+      "approved": true
+    },
+    {
+      "id": "image-2",
+      "approved": true
+    }
+  ],
+  "models": [
+    {
+      "id": "model-1",
+      "approved": true
+    }
+  ],
+  "configurations": [
+    {
+      "id": "t1-c1",
+      "training_run": "t1",
+      "image": "image-1",
+      "model": "model-1",
+      "gpu_count": 8
+    },
+    {
+      "id": "t1-c2",
+      "training_run": "t1",
+      "image": "image-2",
+      "model": "model-1",
+      "gpu_count": 8
+    },
+    {
+      "id": "t2-c1",
+      "training_run": "t2",
+      "image": "image-1",
+      "model": "model-1",
+      "gpu_count": 8
+    },
+    {
+      "id": "t2-c2",
+      "training_run": "t2",
+      "image": "image-2",
+      "model": "model-1",
+      "gpu_count": 8
+    },
+    {
+      "id": "t3-c1",
+      "training_run": "t3",
+      "image": "image-1",
+      "model": "model-1",
+      "gpu_count": 8
+    },
+    {
+      "id": "t3-c2",
+      "training_run": "t3",
+      "image": "image-2",
+      "model": "model-1",
+      "gpu_count": 8
+    },
+    {
+      "id": "t4-c1",
+      "training_run": "t4",
+      "image": "image-1",
+      "model": "model-1",
+      "gpu_count": 8
+    },
+    {
+      "id": "t4-c2",
+      "training_run": "t4",
+      "image": "image-2",
+      "model": "model-1",
+      "gpu_count": 8
+    },
+    {
+      "id": "t5-c1",
+      "training_run": "t5",
+      "image": "image-1",
+      "model": "model-1",
+      "gpu_count": 8
+    },
+    {
+      "id": "t5-c2",
+      "training_run": "t5",
+      "image": "image-2",
+      "model": "model-1",
+      "gpu_count": 8
+    },
+    {
+      "id": "t6-c1",
+      "training_run": "t6",
+      "image": "image-1",
+      "model": "model-1",
+      "gpu_count": 8
+    },
+    {
+      "id": "t6-c2",
+      "training_run": "t6",
+      "image": "image-2",
+      "model": "model-1",
+      "gpu_count": 8
+    },
+    {
+      "id": "t7-c1",
+      "training_run": "t7",
+      "image": "image-1",
+      "model": "model-1",
+      "gpu_count": 8
+    },
+    {
+      "id": "t7-c2",
+      "training_run": "t7",
+      "image": "image-2",
+      "model": "model-1",
+      "gpu_count": 8
+    },
+    {
+      "id": "t8-c1",
+      "training_run": "t8",
+      "image": "image-1",
+      "model": "model-1",
+      "gpu_count": 8
+    },
+    {
+      "id": "t8-c2",
+      "training_run": "t8",
+      "image": "image-2",
+      "model": "model-1",
+      "gpu_count": 8
+    }
+  ],
+  "training_runs": [
+    {
+      "id": "t1",
+      "owner": "party-a",
+      "current_configuration": "t1-c1",
+      "status": "declared"
+    },
+    {
+      "id": "t2",
+      "owner": "party-a",
+      "current_configuration": "t2-c1",
+      "status": "declared"
+    },
+    {
+      "id": "t3",
+      "owner": "party-a",
+      "current_configuration": "t3-c1",
+      "status": "declared"
+    },
+    {
+      "id": "t4",
+      "owner": "party-a",
+      "current_configuration": "t4-c1",
+      "status": "declared"
+    },
+    {
+      "id": "t5",
+      "owner": "party-a",
+      "current_configuration": "t5-c1",
+      "status": "declared"
+    },
+    {
+      "id": "t6",
+      "owner": "party-a",
+      "current_configuration": "t6-c1",
+      "status": "declared"
+    },
+    {
+      "id": "t7",
+      "owner": "party-a",
+      "current_configuration": "t7-c1",
+      "status": "declared"
+    },
+    {
+      "id": "t8",
+      "owner": "party-a",
+      "current_configuration": "t8-c1",
+      "status": "declared"
+    }
+  ],
+  "approvals": [
+    {
+      "id": "t1-approval-a",
+      "training_run": "t1",
+      "issuer": "approver-a",
+      "configuration": "t1-c1",
+      "approved": true
+    },
+    {
+      "id": "t1-approval-b",
+      "training_run": "t1",
+      "issuer": "approver-b",
+      "configuration": "t1-c1",
+      "approved": true
+    },
+    {
+      "id": "t2-approval-a",
+      "training_run": "t2",
+      "issuer": "approver-a",
+      "configuration": "t2-c1",
+      "approved": true
+    },
+    {
+      "id": "t2-approval-b",
+      "training_run": "t2",
+      "issuer": "approver-b",
+      "configuration": "t2-c1",
+      "approved": true
+    },
+    {
+      "id": "t3-approval-a",
+      "training_run": "t3",
+      "issuer": "approver-a",
+      "configuration": "t3-c1",
+      "approved": true
+    },
+    {
+      "id": "t3-approval-b",
+      "training_run": "t3",
+      "issuer": "approver-b",
+      "configuration": "t3-c1",
+      "approved": true
+    },
+    {
+      "id": "t4-approval-a",
+      "training_run": "t4",
+      "issuer": "approver-a",
+      "configuration": "t4-c1",
+      "approved": true
+    },
+    {
+      "id": "t4-approval-b",
+      "training_run": "t4",
+      "issuer": "approver-b",
+      "configuration": "t4-c1",
+      "approved": true
+    },
+    {
+      "id": "t5-approval-a",
+      "training_run": "t5",
+      "issuer": "approver-a",
+      "configuration": "t5-c1",
+      "approved": true
+    },
+    {
+      "id": "t5-approval-b",
+      "training_run": "t5",
+      "issuer": "approver-b",
+      "configuration": "t5-c1",
+      "approved": true
+    },
+    {
+      "id": "t6-approval-a",
+      "training_run": "t6",
+      "issuer": "approver-a",
+      "configuration": "t6-c1",
+      "approved": true
+    },
+    {
+      "id": "t6-approval-b",
+      "training_run": "t6",
+      "issuer": "approver-b",
+      "configuration": "t6-c1",
+      "approved": true
+    },
+    {
+      "id": "t7-approval-a",
+      "training_run": "t7",
+      "issuer": "approver-a",
+      "configuration": "t7-c1",
+      "approved": true
+    },
+    {
+      "id": "t7-approval-b",
+      "training_run": "t7",
+      "issuer": "approver-b",
+      "configuration": "t7-c1",
+      "approved": true
+    },
+    {
+      "id": "t8-approval-a",
+      "training_run": "t8",
+      "issuer": "approver-a",
+      "configuration": "t8-c1",
+      "approved": true
+    },
+    {
+      "id": "t8-approval-b",
+      "training_run": "t8",
+      "issuer": "approver-b",
+      "configuration": "t8-c1",
+      "approved": true
+    }
+  ],
+  "rulesets": [
+    {
+      "facility": "facility-a",
+      "required_parties": [
+        "party-a",
+        "party-b"
+      ],
+      "require_fresh_approval": true
+    }
+  ],
+  "bounds": {
+    "approvals": 32
+  }
+}

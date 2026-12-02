@@ -1,0 +1,67 @@
+UNSAFE     01_missing_party_approval | joint_approval_on_start
+UNSAFE     01_missing_party_approval | fresh_joint_approval_on_start
+UNSAFE     01_missing_party_approval | fresh_joint_approval_on_start_decomposed
+SAFE       01_missing_party_approval | approved_configuration_on_start
+SAFE       01_missing_party_approval | resource_capacity
+SAFE       02_stale_approval | joint_approval_on_start
+UNSAFE     02_stale_approval | fresh_joint_approval_on_start
+UNSAFE     02_stale_approval | fresh_joint_approval_on_start_decomposed
+SAFE       02_stale_approval | approved_configuration_on_start
+SAFE       02_stale_approval | resource_capacity
+SAFE       03_update_then_start | joint_approval_on_start
+UNSAFE     03_update_then_start | fresh_joint_approval_on_start
+UNSAFE     03_update_then_start | fresh_joint_approval_on_start_decomposed
+SAFE       03_update_then_start | approved_configuration_on_start
+SAFE       03_update_then_start | resource_capacity
+SAFE       04_mixed_version_approvals | joint_approval_on_start
+UNSAFE     04_mixed_version_approvals | fresh_joint_approval_on_start
+UNSAFE     04_mixed_version_approvals | fresh_joint_approval_on_start_decomposed
+SAFE       04_mixed_version_approvals | approved_configuration_on_start
+SAFE       04_mixed_version_approvals | resource_capacity
+SAFE       05_secure_baseline | joint_approval_on_start
+SAFE       05_secure_baseline | fresh_joint_approval_on_start
+SAFE       05_secure_baseline | fresh_joint_approval_on_start_decomposed
+SAFE       05_secure_baseline | approved_configuration_on_start
+SAFE       05_secure_baseline | resource_capacity
+SAFE       06_declare_approve_start | joint_approval_on_start
+SAFE       06_declare_approve_start | fresh_joint_approval_on_start
+SAFE       06_declare_approve_start | fresh_joint_approval_on_start_decomposed
+SAFE       06_declare_approve_start | approved_configuration_on_start
+SAFE       06_declare_approve_start | resource_capacity
+SAFE       07_large_secure | fresh_joint_approval_on_start_decomposed
+SAFE       07_large_secure | approved_configuration_on_start
+SAFE       07_large_secure | resource_capacity
+SAFE       07_large_secure | fresh_joint_approval_on_start
+SAFE       07_large_secure | joint_approval_on_start
+SAFE       08_large_stale_approval | joint_approval_on_start
+UNSAFE     08_large_stale_approval | fresh_joint_approval_on_start_decomposed
+SAFE       08_large_stale_approval | approved_configuration_on_start
+SAFE       08_large_stale_approval | resource_capacity
+SAFE       09_diag_principals20 | joint_approval_on_start
+SAFE       09_diag_principals20 | fresh_joint_approval_on_start
+SAFE       09_diag_principals20 | fresh_joint_approval_on_start_decomposed
+SAFE       09_diag_principals20 | approved_configuration_on_start
+SAFE       09_diag_principals20 | resource_capacity
+SAFE       10_diag_configurations12 | joint_approval_on_start
+SAFE       10_diag_configurations12 | fresh_joint_approval_on_start
+SAFE       10_diag_configurations12 | fresh_joint_approval_on_start_decomposed
+SAFE       10_diag_configurations12 | approved_configuration_on_start
+SAFE       10_diag_configurations12 | resource_capacity
+SAFE       11_diag_approval_slots24 | joint_approval_on_start
+SAFE       11_diag_approval_slots24 | fresh_joint_approval_on_start
+SAFE       11_diag_approval_slots24 | fresh_joint_approval_on_start_decomposed
+SAFE       11_diag_approval_slots24 | approved_configuration_on_start
+SAFE       11_diag_approval_slots24 | resource_capacity
+SAFE       12_diag_training_runs8 | joint_approval_on_start
+SAFE       12_diag_training_runs8 | fresh_joint_approval_on_start
+SAFE       12_diag_training_runs8 | fresh_joint_approval_on_start_decomposed
+SAFE       12_diag_training_runs8 | approved_configuration_on_start
+SAFE       12_diag_training_runs8 | resource_capacity
+
+SUMMARY
+SAFE:      49
+UNSAFE:    10
+UNKNOWN:   0
+ERROR:     0
+NO_RESULT: 0
+TOTAL:     59
