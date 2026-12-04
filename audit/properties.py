@@ -57,12 +57,12 @@ from .authorization_engine import (
 
 PROPERTIES = frozenset({
     "joint_approval_on_start",
+    "joint_approval_on_start_decomposed",
     "fresh_joint_approval_on_start",
     "fresh_joint_approval_on_start_decomposed",
     "approved_configuration_on_start",
     "resource_capacity",
 })
-
 
 def _running_training(spec, state, property_for_run):
     """
@@ -185,12 +185,31 @@ def joint_approval_on_start(spec, state):
 # -----------------------------------------------------------------------------
 
 
-def fresh_joint_approval_on_start_terms(spec, state):
+def joint_approval_terms(spec, state, *, fresh):
     """
-    Construct the individual fresh joint approval obligations.
+    Construct the individual joint approval obligations,
+    with or without revision freshness.
 
-    Pᵢₚ(S) ≜
-        Running(Tᵢ) ⇒ HasApprovals(S, Tᵢ, {p}, True)
+    Let:
+        Tᵢ       : Symbolic training run at fixed slot i
+        Parties  : Full immutable treaty party catalogue
+        fresh    : Boolean revision freshness requirement
+
+    Running(Tᵢ) ≜ Status(Tᵢ) = "running"
+
+    Individual obligation:
+
+        Pᵢₚ(S) ≜
+            Running(Tᵢ) ⇒ HasApprovals(S, Tᵢ, {p}, fresh)
+
+    Complete property:
+
+        JointApproval(S, fresh) ≜
+            ⋀ᵢ ⋀_{p ∈ Parties} Pᵢₚ(S)
+
+    Where:
+        fresh=False: Joint approval regardless of revision.
+        fresh=True:  Joint approval for the current revision.
 
     Returns:
         A list of quantifier-free Boolean SMT terms, one for each
@@ -218,9 +237,9 @@ def fresh_joint_approval_on_start_terms(spec, state):
         for party_id in sorted(spec.party_ids):
 
             # -----------------------------------------------------------------
-            # 2. FRESH APPROVAL FROM THE SELECTED PARTY
+            # 2. APPROVAL FROM THE SELECTED PARTY
             #
-            # Approvedᵢₚ(S) ≜ HasApprovals(S, Tᵢ, {p}, True)
+            # Approvedᵢₚ(S) ≜ HasApprovals(S, Tᵢ, {p}, fresh)
             # -----------------------------------------------------------------
 
             approved = has_approvals(
@@ -228,7 +247,7 @@ def fresh_joint_approval_on_start_terms(spec, state):
                 state,
                 run,
                 required_parties=(party_id,),
-                fresh=True,
+                fresh=fresh,
             )
 
             # -----------------------------------------------------------------
@@ -242,7 +261,6 @@ def fresh_joint_approval_on_start_terms(spec, state):
             )
 
     return properties
-
 
 def fresh_joint_approval_on_start(spec, state):
     """
@@ -445,11 +463,18 @@ def property_term(spec, state, name):
     # -------------------------------------------------------------------------
 
     properties = {
-        "joint_approval_on_start": joint_approval_on_start,
-        "fresh_joint_approval_on_start": fresh_joint_approval_on_start,
-        "fresh_joint_approval_on_start_decomposed": fresh_joint_approval_on_start,
-        "approved_configuration_on_start": approved_configuration_on_start,
-        "resource_capacity": resource_capacity,
+        "joint_approval_on_start":
+            joint_approval_on_start,
+        "joint_approval_on_start_decomposed":
+            joint_approval_on_start,
+        "fresh_joint_approval_on_start":
+            fresh_joint_approval_on_start,
+        "fresh_joint_approval_on_start_decomposed":
+            fresh_joint_approval_on_start,
+        "approved_configuration_on_start":
+            approved_configuration_on_start,
+        "resource_capacity":
+            resource_capacity,
     }
 
     # -------------------------------------------------------------------------
@@ -485,16 +510,40 @@ def property_term(spec, state, name):
 
 def property_terms(spec, state, name):
     """
-    Construct the verification obligations associated with the
-    selected security property.
+    Construct the verification obligations associated with
+    the selected security property.
 
-    Properties supporting decomposition return multiple SMT terms.
-    Other properties return a singleton list.
+    PropertyTerms(S, name) ≜ [P₁(S), ..., Pₙ(S)]
+
+    Such that:
+
+        PropertyTerm(S, name) ≡ ⋀ᵢ Pᵢ(S)
+
+    For decomposed joint approval properties:
+
+        Pᵢₚ(S) ≜
+            Running(Tᵢ) ⇒ HasApprovals(S, Tᵢ, {p}, fresh)
+
+    Where:
+        fresh=False: Joint approval regardless of revision.
+        fresh=True:  Joint approval for the current revision.
+
+    Decomposition preserves the original property semantics
+    while enabling smaller verification obligations.
+
+    An empty conjunction is represented by True.
+    Non-decomposed properties return a singleton list.
     """
+
+    if name == "joint_approval_on_start_decomposed":
+        return (
+            joint_approval_terms(spec, state, fresh=False)
+            or [spec.solver.mkTrue()]
+        )
 
     if name == "fresh_joint_approval_on_start_decomposed":
         return (
-            fresh_joint_approval_on_start_terms(spec, state)
+            joint_approval_terms(spec, state, fresh=True)
             or [spec.solver.mkTrue()]
         )
 

@@ -28,6 +28,7 @@ SAFE       06_declare_approve_start | fresh_joint_approval_on_start
 SAFE       06_declare_approve_start | fresh_joint_approval_on_start_decomposed
 SAFE       06_declare_approve_start | approved_configuration_on_start
 SAFE       06_declare_approve_start | resource_capacity
+SAFE       07_large_secure | joint_approval_on_start_decomposed
 SAFE       07_large_secure | fresh_joint_approval_on_start_decomposed
 SAFE       07_large_secure | approved_configuration_on_start
 SAFE       07_large_secure | resource_capacity
@@ -59,9 +60,9 @@ SAFE       12_diag_training_runs8 | approved_configuration_on_start
 SAFE       12_diag_training_runs8 | resource_capacity
 
 SUMMARY
-SAFE:      49
+SAFE:      50
 UNSAFE:    10
 UNKNOWN:   0
 ERROR:     0
 NO_RESULT: 0
-TOTAL:     59
+TOTAL:     60

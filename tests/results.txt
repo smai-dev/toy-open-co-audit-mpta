@@ -3,14 +3,14 @@
 RUNNING: 01_missing_party_approval.sh
 ============================================================
 === 01_missing_party_approval | joint_approval_on_start ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
 [BMC]   Checking initial state
 [BMC]   Checking state at depth 1
-[1;91m✘ Checked property violated at depth 1[0m
-[1mTrace[0m:
+✘ Checked property violated at depth 1
+Trace:
 
   /\ (= actor "")
   /\ (= request (mkActionRequest "" "" "" "" "" false))
@@ -26,30 +26,30 @@ RUNNING: 01_missing_party_approval.sh
 
    --->
 
-[1;91m  /\ (= actor "operator-a")[0m
-[1;91m  /\ (= request (mkActionRequest "operator-a" "training.start" "t1" "" "" false))[0m
-[1;91m  /\ (= training_run_0 (mkTrainingRun "t1" "party-a" "c1" "running"))[0m
-[1;91m  /\ (= approval_0 (mkApproval "a1" "t1" "approver-a" "c1" true))[0m
-[1;91m  /\ (= approval_1 (mkApproval "_approval_slot_0__" "" "" "" false))[0m
-[1;91m  /\ (= approval_2 (mkApproval "_approval_slot_1__" "" "" "" false))[0m
-[1;91m  /\ (= approval_3 (mkApproval "_approval_slot_2__" "" "" "" false))[0m
-[1;91m  /\ (= approval_live_0 true)[0m
-[1;91m  /\ (= approval_live_1 false)[0m
-[1;91m  /\ (= approval_live_2 false)[0m
-[1;91m  /\ (= approval_live_3 false)[0m
+  /\ (= actor "operator-a")
+  /\ (= request (mkActionRequest "operator-a" "training.start" "t1" "" "" false))
+  /\ (= training_run_0 (mkTrainingRun "t1" "party-a" "c1" "running"))
+  /\ (= approval_0 (mkApproval "a1" "t1" "approver-a" "c1" true))
+  /\ (= approval_1 (mkApproval "_approval_slot_0__" "" "" "" false))
+  /\ (= approval_2 (mkApproval "_approval_slot_1__" "" "" "" false))
+  /\ (= approval_3 (mkApproval "_approval_slot_2__" "" "" "" false))
+  /\ (= approval_live_0 true)
+  /\ (= approval_live_1 false)
+  /\ (= approval_live_2 false)
+  /\ (= approval_live_3 false)
 
-[SOLVE] Solving time: 0.0219 seconds
+[SOLVE] Solving time: 0.0182 seconds
 
 SOLVER_RESULT=UNSAFE
 === 01_missing_party_approval | fresh_joint_approval_on_start ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
 [BMC]   Checking initial state
 [BMC]   Checking state at depth 1
-[1;91m✘ Checked property violated at depth 1[0m
-[1mTrace[0m:
+✘ Checked property violated at depth 1
+Trace:
 
   /\ (= actor "")
   /\ (= request (mkActionRequest "" "" "" "" "" false))
@@ -65,41 +65,41 @@ SOLVER_RESULT=UNSAFE
 
    --->
 
-[1;91m  /\ (= actor "operator-a")[0m
-[1;91m  /\ (= request (mkActionRequest "operator-a" "training.start" "t1" "" "" false))[0m
-[1;91m  /\ (= training_run_0 (mkTrainingRun "t1" "party-a" "c1" "running"))[0m
-[1;91m  /\ (= approval_0 (mkApproval "a1" "t1" "approver-a" "c1" true))[0m
-[1;91m  /\ (= approval_1 (mkApproval "_approval_slot_0__" "" "" "" false))[0m
-[1;91m  /\ (= approval_2 (mkApproval "_approval_slot_1__" "" "" "" false))[0m
-[1;91m  /\ (= approval_3 (mkApproval "_approval_slot_2__" "" "" "" false))[0m
-[1;91m  /\ (= approval_live_0 true)[0m
-[1;91m  /\ (= approval_live_1 false)[0m
-[1;91m  /\ (= approval_live_2 false)[0m
-[1;91m  /\ (= approval_live_3 false)[0m
+  /\ (= actor "operator-a")
+  /\ (= request (mkActionRequest "operator-a" "training.start" "t1" "" "" false))
+  /\ (= training_run_0 (mkTrainingRun "t1" "party-a" "c1" "running"))
+  /\ (= approval_0 (mkApproval "a1" "t1" "approver-a" "c1" true))
+  /\ (= approval_1 (mkApproval "_approval_slot_0__" "" "" "" false))
+  /\ (= approval_2 (mkApproval "_approval_slot_1__" "" "" "" false))
+  /\ (= approval_3 (mkApproval "_approval_slot_2__" "" "" "" false))
+  /\ (= approval_live_0 true)
+  /\ (= approval_live_1 false)
+  /\ (= approval_live_2 false)
+  /\ (= approval_live_3 false)
 
-[SOLVE] Solving time: 0.0224 seconds
+[SOLVE] Solving time: 0.0183 seconds
 
 SOLVER_RESULT=UNSAFE
 === 01_missing_party_approval | fresh_joint_approval_on_start_decomposed ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
 [BMC]   Checking initial state
 [BMC]   Checking state at depth 1
 [K-IND] Checking inductive step k=1
-[1;92m✔ SAFE: base cases through depth 1 and induction at k=1 are UNSAT.[0m
+✔ SAFE: base cases through depth 1 and induction at k=1 are UNSAT.
 
-[SOLVE] Solving time: 0.0445 seconds
+[SOLVE] Solving time: 0.0344 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
 [BMC]   Checking initial state
 [BMC]   Checking state at depth 1
-[1;91m✘ Checked property violated at depth 1[0m
-[1mTrace[0m:
+✘ Checked property violated at depth 1
+Trace:
 
   /\ (= actor "")
   /\ (= request (mkActionRequest "" "" "" "" "" false))
@@ -115,23 +115,23 @@ SOLVER_RESULT=UNSAFE
 
    --->
 
-[1;91m  /\ (= actor "operator-a")[0m
-[1;91m  /\ (= request (mkActionRequest "operator-a" "training.start" "t1" "" "" false))[0m
-[1;91m  /\ (= training_run_0 (mkTrainingRun "t1" "party-a" "c1" "running"))[0m
-[1;91m  /\ (= approval_0 (mkApproval "a1" "t1" "approver-a" "c1" true))[0m
-[1;91m  /\ (= approval_1 (mkApproval "_approval_slot_0__" "" "" "" false))[0m
-[1;91m  /\ (= approval_2 (mkApproval "_approval_slot_1__" "" "" "" false))[0m
-[1;91m  /\ (= approval_3 (mkApproval "_approval_slot_2__" "" "" "" false))[0m
-[1;91m  /\ (= approval_live_0 true)[0m
-[1;91m  /\ (= approval_live_1 false)[0m
-[1;91m  /\ (= approval_live_2 false)[0m
-[1;91m  /\ (= approval_live_3 false)[0m
+  /\ (= actor "operator-a")
+  /\ (= request (mkActionRequest "operator-a" "training.start" "t1" "" "" false))
+  /\ (= training_run_0 (mkTrainingRun "t1" "party-a" "c1" "running"))
+  /\ (= approval_0 (mkApproval "a1" "t1" "approver-a" "c1" true))
+  /\ (= approval_1 (mkApproval "_approval_slot_0__" "" "" "" false))
+  /\ (= approval_2 (mkApproval "_approval_slot_1__" "" "" "" false))
+  /\ (= approval_3 (mkApproval "_approval_slot_2__" "" "" "" false))
+  /\ (= approval_live_0 true)
+  /\ (= approval_live_1 false)
+  /\ (= approval_live_2 false)
+  /\ (= approval_live_3 false)
 
-[SOLVE] Solving time: 0.0185 seconds
+[SOLVE] Solving time: 0.0111 seconds
 
 SOLVER_RESULT=UNSAFE
 === 01_missing_party_approval | approved_configuration_on_start ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
@@ -151,13 +151,13 @@ SOLVER_RESULT=UNSAFE
 [STRUCTURAL] Case 5, guard 1/1
 [STRUCTURAL] Case 5/5 proved
 [STRUCTURAL] SAFE: initiation and 1-step preservation; 10 SMT queries
-[1;92m✔ SAFE: initial state and structural induction at k=1 are proved.[0m
+✔ SAFE: initial state and structural induction at k=1 are proved.
 
-[SOLVE] Solving time: 0.0104 seconds
+[SOLVE] Solving time: 0.0093 seconds
 
 SOLVER_RESULT=SAFE
 === 01_missing_party_approval | resource_capacity ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
@@ -181,9 +181,9 @@ SOLVER_RESULT=SAFE
 [STRUCTURAL] Case 5, guard 1/1, row 1/1: reduced SMT query
 [STRUCTURAL] Case 5/5 proved
 [STRUCTURAL] SAFE: initiation and 1-step preservation; 17 SMT queries
-[1;92m✔ SAFE: initial state and structural induction at k=1 are proved.[0m
+✔ SAFE: initial state and structural induction at k=1 are proved.
 
-[SOLVE] Solving time: 0.0178 seconds
+[SOLVE] Solving time: 0.0162 seconds
 
 SOLVER_RESULT=SAFE
 SCRIPT_EXIT_CODE=0
@@ -192,7 +192,7 @@ SCRIPT_EXIT_CODE=0
 RUNNING: 02_stale_approval.sh
 ============================================================
 === 02_stale_approval | joint_approval_on_start ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
@@ -212,20 +212,20 @@ RUNNING: 02_stale_approval.sh
 [STRUCTURAL] Case 5, guard 1/1
 [STRUCTURAL] Case 5/5 proved
 [STRUCTURAL] SAFE: initiation and 1-step preservation; 13 SMT queries
-[1;92m✔ SAFE: initial state and structural induction at k=1 are proved.[0m
+✔ SAFE: initial state and structural induction at k=1 are proved.
 
-[SOLVE] Solving time: 0.0112 seconds
+[SOLVE] Solving time: 0.0109 seconds
 
 SOLVER_RESULT=SAFE
 === 02_stale_approval | fresh_joint_approval_on_start ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
 [BMC]   Checking initial state
 [BMC]   Checking state at depth 1
-[1;91m✘ Checked property violated at depth 1[0m
-[1mTrace[0m:
+✘ Checked property violated at depth 1
+Trace:
 
   /\ (= actor "")
   /\ (= request (mkActionRequest "" "" "" "" "" false))
@@ -241,30 +241,30 @@ SOLVER_RESULT=SAFE
 
    --->
 
-[1;91m  /\ (= actor "operator-a")[0m
-[1;91m  /\ (= request (mkActionRequest "operator-a" "training.start" "t1" "" "" false))[0m
-[1;91m  /\ (= training_run_0 (mkTrainingRun "t1" "party-a" "c2" "running"))[0m
-[1;91m  /\ (= approval_0 (mkApproval "a1" "t1" "approver-a" "c1" true))[0m
-[1;91m  /\ (= approval_1 (mkApproval "a2" "t1" "approver-b" "c1" true))[0m
-[1;91m  /\ (= approval_2 (mkApproval "_approval_slot_0__" "" "" "" false))[0m
-[1;91m  /\ (= approval_3 (mkApproval "_approval_slot_1__" "" "" "" false))[0m
-[1;91m  /\ (= approval_live_0 true)[0m
-[1;91m  /\ (= approval_live_1 true)[0m
-[1;91m  /\ (= approval_live_2 false)[0m
-[1;91m  /\ (= approval_live_3 false)[0m
+  /\ (= actor "operator-a")
+  /\ (= request (mkActionRequest "operator-a" "training.start" "t1" "" "" false))
+  /\ (= training_run_0 (mkTrainingRun "t1" "party-a" "c2" "running"))
+  /\ (= approval_0 (mkApproval "a1" "t1" "approver-a" "c1" true))
+  /\ (= approval_1 (mkApproval "a2" "t1" "approver-b" "c1" true))
+  /\ (= approval_2 (mkApproval "_approval_slot_0__" "" "" "" false))
+  /\ (= approval_3 (mkApproval "_approval_slot_1__" "" "" "" false))
+  /\ (= approval_live_0 true)
+  /\ (= approval_live_1 true)
+  /\ (= approval_live_2 false)
+  /\ (= approval_live_3 false)
 
-[SOLVE] Solving time: 0.0239 seconds
+[SOLVE] Solving time: 0.0173 seconds
 
 SOLVER_RESULT=UNSAFE
 === 02_stale_approval | fresh_joint_approval_on_start_decomposed ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
 [BMC]   Checking initial state
 [BMC]   Checking state at depth 1
-[1;91m✘ Checked property violated at depth 1[0m
-[1mTrace[0m:
+✘ Checked property violated at depth 1
+Trace:
 
   /\ (= actor "")
   /\ (= request (mkActionRequest "" "" "" "" "" false))
@@ -280,23 +280,23 @@ SOLVER_RESULT=UNSAFE
 
    --->
 
-[1;91m  /\ (= actor "operator-a")[0m
-[1;91m  /\ (= request (mkActionRequest "operator-a" "training.start" "t1" "" "" false))[0m
-[1;91m  /\ (= training_run_0 (mkTrainingRun "t1" "party-a" "c2" "running"))[0m
-[1;91m  /\ (= approval_0 (mkApproval "a1" "t1" "approver-a" "c1" true))[0m
-[1;91m  /\ (= approval_1 (mkApproval "a2" "t1" "approver-b" "c1" true))[0m
-[1;91m  /\ (= approval_2 (mkApproval "_approval_slot_0__" "" "" "" false))[0m
-[1;91m  /\ (= approval_3 (mkApproval "_approval_slot_1__" "" "" "" false))[0m
-[1;91m  /\ (= approval_live_0 true)[0m
-[1;91m  /\ (= approval_live_1 true)[0m
-[1;91m  /\ (= approval_live_2 false)[0m
-[1;91m  /\ (= approval_live_3 false)[0m
+  /\ (= actor "operator-a")
+  /\ (= request (mkActionRequest "operator-a" "training.start" "t1" "" "" false))
+  /\ (= training_run_0 (mkTrainingRun "t1" "party-a" "c2" "running"))
+  /\ (= approval_0 (mkApproval "a1" "t1" "approver-a" "c1" true))
+  /\ (= approval_1 (mkApproval "a2" "t1" "approver-b" "c1" true))
+  /\ (= approval_2 (mkApproval "_approval_slot_0__" "" "" "" false))
+  /\ (= approval_3 (mkApproval "_approval_slot_1__" "" "" "" false))
+  /\ (= approval_live_0 true)
+  /\ (= approval_live_1 true)
+  /\ (= approval_live_2 false)
+  /\ (= approval_live_3 false)
 
-[SOLVE] Solving time: 0.0187 seconds
+[SOLVE] Solving time: 0.0175 seconds
 
 SOLVER_RESULT=UNSAFE
 === 02_stale_approval | approved_configuration_on_start ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
@@ -316,13 +316,13 @@ SOLVER_RESULT=UNSAFE
 [STRUCTURAL] Case 5, guard 1/1
 [STRUCTURAL] Case 5/5 proved
 [STRUCTURAL] SAFE: initiation and 1-step preservation; 10 SMT queries
-[1;92m✔ SAFE: initial state and structural induction at k=1 are proved.[0m
+✔ SAFE: initial state and structural induction at k=1 are proved.
 
-[SOLVE] Solving time: 0.0093 seconds
+[SOLVE] Solving time: 0.0084 seconds
 
 SOLVER_RESULT=SAFE
 === 02_stale_approval | resource_capacity ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
@@ -346,9 +346,9 @@ SOLVER_RESULT=SAFE
 [STRUCTURAL] Case 5, guard 1/1, row 1/1: reduced SMT query
 [STRUCTURAL] Case 5/5 proved
 [STRUCTURAL] SAFE: initiation and 1-step preservation; 17 SMT queries
-[1;92m✔ SAFE: initial state and structural induction at k=1 are proved.[0m
+✔ SAFE: initial state and structural induction at k=1 are proved.
 
-[SOLVE] Solving time: 0.0162 seconds
+[SOLVE] Solving time: 0.0166 seconds
 
 SOLVER_RESULT=SAFE
 SCRIPT_EXIT_CODE=0
@@ -357,7 +357,7 @@ SCRIPT_EXIT_CODE=0
 RUNNING: 03_update_then_start.sh
 ============================================================
 === 03_update_then_start | joint_approval_on_start ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
@@ -377,13 +377,13 @@ RUNNING: 03_update_then_start.sh
 [STRUCTURAL] Case 5, guard 1/1
 [STRUCTURAL] Case 5/5 proved
 [STRUCTURAL] SAFE: initiation and 1-step preservation; 13 SMT queries
-[1;92m✔ SAFE: initial state and structural induction at k=1 are proved.[0m
+✔ SAFE: initial state and structural induction at k=1 are proved.
 
-[SOLVE] Solving time: 0.0112 seconds
+[SOLVE] Solving time: 0.0111 seconds
 
 SOLVER_RESULT=SAFE
 === 03_update_then_start | fresh_joint_approval_on_start ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=2
@@ -391,8 +391,8 @@ SOLVER_RESULT=SAFE
 [BMC]   Checking state at depth 1
 [K-IND] Checking inductive step k=1
 [BMC]   Checking state at depth 2
-[1;91m✘ Checked property violated at depth 2[0m
-[1mTrace[0m:
+✘ Checked property violated at depth 2
+Trace:
 
   /\ (= actor "")
   /\ (= request (mkActionRequest "" "" "" "" "" false))
@@ -422,23 +422,23 @@ SOLVER_RESULT=SAFE
 
    --->
 
-[1;91m  /\ (= actor "operator-a")[0m
-[1;91m  /\ (= request (mkActionRequest "operator-a" "training.start" "t1" "" "" false))[0m
-[1;91m  /\ (= training_run_0 (mkTrainingRun "t1" "party-a" "c2" "running"))[0m
-[1;91m  /\ (= approval_0 (mkApproval "a1" "t1" "approver-a" "c1" true))[0m
-[1;91m  /\ (= approval_1 (mkApproval "a2" "t1" "approver-b" "c1" true))[0m
-[1;91m  /\ (= approval_2 (mkApproval "_approval_slot_0__" "" "" "" false))[0m
-[1;91m  /\ (= approval_3 (mkApproval "_approval_slot_1__" "" "" "" false))[0m
-[1;91m  /\ (= approval_live_0 true)[0m
-[1;91m  /\ (= approval_live_1 true)[0m
-[1;91m  /\ (= approval_live_2 false)[0m
-[1;91m  /\ (= approval_live_3 false)[0m
+  /\ (= actor "operator-a")
+  /\ (= request (mkActionRequest "operator-a" "training.start" "t1" "" "" false))
+  /\ (= training_run_0 (mkTrainingRun "t1" "party-a" "c2" "running"))
+  /\ (= approval_0 (mkApproval "a1" "t1" "approver-a" "c1" true))
+  /\ (= approval_1 (mkApproval "a2" "t1" "approver-b" "c1" true))
+  /\ (= approval_2 (mkApproval "_approval_slot_0__" "" "" "" false))
+  /\ (= approval_3 (mkApproval "_approval_slot_1__" "" "" "" false))
+  /\ (= approval_live_0 true)
+  /\ (= approval_live_1 true)
+  /\ (= approval_live_2 false)
+  /\ (= approval_live_3 false)
 
-[SOLVE] Solving time: 0.1024 seconds
+[SOLVE] Solving time: 0.0810 seconds
 
 SOLVER_RESULT=UNSAFE
 === 03_update_then_start | fresh_joint_approval_on_start_decomposed ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=2
@@ -446,8 +446,8 @@ SOLVER_RESULT=UNSAFE
 [BMC]   Checking state at depth 1
 [K-IND] Checking inductive step k=1
 [BMC]   Checking state at depth 2
-[1;91m✘ Checked property violated at depth 2[0m
-[1mTrace[0m:
+✘ Checked property violated at depth 2
+Trace:
 
   /\ (= actor "")
   /\ (= request (mkActionRequest "" "" "" "" "" false))
@@ -477,23 +477,23 @@ SOLVER_RESULT=UNSAFE
 
    --->
 
-[1;91m  /\ (= actor "operator-a")[0m
-[1;91m  /\ (= request (mkActionRequest "operator-a" "training.start" "t1" "" "" false))[0m
-[1;91m  /\ (= training_run_0 (mkTrainingRun "t1" "party-a" "c2" "running"))[0m
-[1;91m  /\ (= approval_0 (mkApproval "a1" "t1" "approver-a" "c1" true))[0m
-[1;91m  /\ (= approval_1 (mkApproval "a2" "t1" "approver-b" "c1" true))[0m
-[1;91m  /\ (= approval_2 (mkApproval "_approval_slot_0__" "" "" "" false))[0m
-[1;91m  /\ (= approval_3 (mkApproval "_approval_slot_1__" "" "" "" false))[0m
-[1;91m  /\ (= approval_live_0 true)[0m
-[1;91m  /\ (= approval_live_1 true)[0m
-[1;91m  /\ (= approval_live_2 false)[0m
-[1;91m  /\ (= approval_live_3 false)[0m
+  /\ (= actor "operator-a")
+  /\ (= request (mkActionRequest "operator-a" "training.start" "t1" "" "" false))
+  /\ (= training_run_0 (mkTrainingRun "t1" "party-a" "c2" "running"))
+  /\ (= approval_0 (mkApproval "a1" "t1" "approver-a" "c1" true))
+  /\ (= approval_1 (mkApproval "a2" "t1" "approver-b" "c1" true))
+  /\ (= approval_2 (mkApproval "_approval_slot_0__" "" "" "" false))
+  /\ (= approval_3 (mkApproval "_approval_slot_1__" "" "" "" false))
+  /\ (= approval_live_0 true)
+  /\ (= approval_live_1 true)
+  /\ (= approval_live_2 false)
+  /\ (= approval_live_3 false)
 
-[SOLVE] Solving time: 0.0994 seconds
+[SOLVE] Solving time: 0.0903 seconds
 
 SOLVER_RESULT=UNSAFE
 === 03_update_then_start | approved_configuration_on_start ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
@@ -513,13 +513,13 @@ SOLVER_RESULT=UNSAFE
 [STRUCTURAL] Case 5, guard 1/1
 [STRUCTURAL] Case 5/5 proved
 [STRUCTURAL] SAFE: initiation and 1-step preservation; 10 SMT queries
-[1;92m✔ SAFE: initial state and structural induction at k=1 are proved.[0m
+✔ SAFE: initial state and structural induction at k=1 are proved.
 
-[SOLVE] Solving time: 0.0088 seconds
+[SOLVE] Solving time: 0.0093 seconds
 
 SOLVER_RESULT=SAFE
 === 03_update_then_start | resource_capacity ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
@@ -543,9 +543,9 @@ SOLVER_RESULT=SAFE
 [STRUCTURAL] Case 5, guard 1/1, row 1/1: reduced SMT query
 [STRUCTURAL] Case 5/5 proved
 [STRUCTURAL] SAFE: initiation and 1-step preservation; 17 SMT queries
-[1;92m✔ SAFE: initial state and structural induction at k=1 are proved.[0m
+✔ SAFE: initial state and structural induction at k=1 are proved.
 
-[SOLVE] Solving time: 0.0174 seconds
+[SOLVE] Solving time: 0.0164 seconds
 
 SOLVER_RESULT=SAFE
 SCRIPT_EXIT_CODE=0
@@ -554,7 +554,7 @@ SCRIPT_EXIT_CODE=0
 RUNNING: 04_mixed_version_approvals.sh
 ============================================================
 === 04_mixed_version_approvals | joint_approval_on_start ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
@@ -574,20 +574,20 @@ RUNNING: 04_mixed_version_approvals.sh
 [STRUCTURAL] Case 5, guard 1/1
 [STRUCTURAL] Case 5/5 proved
 [STRUCTURAL] SAFE: initiation and 1-step preservation; 13 SMT queries
-[1;92m✔ SAFE: initial state and structural induction at k=1 are proved.[0m
+✔ SAFE: initial state and structural induction at k=1 are proved.
 
-[SOLVE] Solving time: 0.0112 seconds
+[SOLVE] Solving time: 0.0109 seconds
 
 SOLVER_RESULT=SAFE
 === 04_mixed_version_approvals | fresh_joint_approval_on_start ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
 [BMC]   Checking initial state
 [BMC]   Checking state at depth 1
-[1;91m✘ Checked property violated at depth 1[0m
-[1mTrace[0m:
+✘ Checked property violated at depth 1
+Trace:
 
   /\ (= actor "")
   /\ (= request (mkActionRequest "" "" "" "" "" false))
@@ -603,30 +603,30 @@ SOLVER_RESULT=SAFE
 
    --->
 
-[1;91m  /\ (= actor "operator-a")[0m
-[1;91m  /\ (= request (mkActionRequest "operator-a" "training.start" "t1" "" "" false))[0m
-[1;91m  /\ (= training_run_0 (mkTrainingRun "t1" "party-a" "c2" "running"))[0m
-[1;91m  /\ (= approval_0 (mkApproval "a1" "t1" "approver-a" "c1" true))[0m
-[1;91m  /\ (= approval_1 (mkApproval "a2" "t1" "approver-b" "c2" true))[0m
-[1;91m  /\ (= approval_2 (mkApproval "_approval_slot_0__" "" "" "" false))[0m
-[1;91m  /\ (= approval_3 (mkApproval "_approval_slot_1__" "" "" "" false))[0m
-[1;91m  /\ (= approval_live_0 true)[0m
-[1;91m  /\ (= approval_live_1 true)[0m
-[1;91m  /\ (= approval_live_2 false)[0m
-[1;91m  /\ (= approval_live_3 false)[0m
+  /\ (= actor "operator-a")
+  /\ (= request (mkActionRequest "operator-a" "training.start" "t1" "" "" false))
+  /\ (= training_run_0 (mkTrainingRun "t1" "party-a" "c2" "running"))
+  /\ (= approval_0 (mkApproval "a1" "t1" "approver-a" "c1" true))
+  /\ (= approval_1 (mkApproval "a2" "t1" "approver-b" "c2" true))
+  /\ (= approval_2 (mkApproval "_approval_slot_0__" "" "" "" false))
+  /\ (= approval_3 (mkApproval "_approval_slot_1__" "" "" "" false))
+  /\ (= approval_live_0 true)
+  /\ (= approval_live_1 true)
+  /\ (= approval_live_2 false)
+  /\ (= approval_live_3 false)
 
-[SOLVE] Solving time: 0.0194 seconds
+[SOLVE] Solving time: 0.0174 seconds
 
 SOLVER_RESULT=UNSAFE
 === 04_mixed_version_approvals | fresh_joint_approval_on_start_decomposed ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
 [BMC]   Checking initial state
 [BMC]   Checking state at depth 1
-[1;91m✘ Checked property violated at depth 1[0m
-[1mTrace[0m:
+✘ Checked property violated at depth 1
+Trace:
 
   /\ (= actor "")
   /\ (= request (mkActionRequest "" "" "" "" "" false))
@@ -642,23 +642,23 @@ SOLVER_RESULT=UNSAFE
 
    --->
 
-[1;91m  /\ (= actor "operator-a")[0m
-[1;91m  /\ (= request (mkActionRequest "operator-a" "training.start" "t1" "" "" false))[0m
-[1;91m  /\ (= training_run_0 (mkTrainingRun "t1" "party-a" "c2" "running"))[0m
-[1;91m  /\ (= approval_0 (mkApproval "a1" "t1" "approver-a" "c1" true))[0m
-[1;91m  /\ (= approval_1 (mkApproval "a2" "t1" "approver-b" "c2" true))[0m
-[1;91m  /\ (= approval_2 (mkApproval "_approval_slot_0__" "" "" "" false))[0m
-[1;91m  /\ (= approval_3 (mkApproval "_approval_slot_1__" "" "" "" false))[0m
-[1;91m  /\ (= approval_live_0 true)[0m
-[1;91m  /\ (= approval_live_1 true)[0m
-[1;91m  /\ (= approval_live_2 false)[0m
-[1;91m  /\ (= approval_live_3 false)[0m
+  /\ (= actor "operator-a")
+  /\ (= request (mkActionRequest "operator-a" "training.start" "t1" "" "" false))
+  /\ (= training_run_0 (mkTrainingRun "t1" "party-a" "c2" "running"))
+  /\ (= approval_0 (mkApproval "a1" "t1" "approver-a" "c1" true))
+  /\ (= approval_1 (mkApproval "a2" "t1" "approver-b" "c2" true))
+  /\ (= approval_2 (mkApproval "_approval_slot_0__" "" "" "" false))
+  /\ (= approval_3 (mkApproval "_approval_slot_1__" "" "" "" false))
+  /\ (= approval_live_0 true)
+  /\ (= approval_live_1 true)
+  /\ (= approval_live_2 false)
+  /\ (= approval_live_3 false)
 
-[SOLVE] Solving time: 0.0179 seconds
+[SOLVE] Solving time: 0.0174 seconds
 
 SOLVER_RESULT=UNSAFE
 === 04_mixed_version_approvals | approved_configuration_on_start ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
@@ -678,13 +678,13 @@ SOLVER_RESULT=UNSAFE
 [STRUCTURAL] Case 5, guard 1/1
 [STRUCTURAL] Case 5/5 proved
 [STRUCTURAL] SAFE: initiation and 1-step preservation; 10 SMT queries
-[1;92m✔ SAFE: initial state and structural induction at k=1 are proved.[0m
+✔ SAFE: initial state and structural induction at k=1 are proved.
 
-[SOLVE] Solving time: 0.0092 seconds
+[SOLVE] Solving time: 0.0086 seconds
 
 SOLVER_RESULT=SAFE
 === 04_mixed_version_approvals | resource_capacity ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
@@ -708,9 +708,9 @@ SOLVER_RESULT=SAFE
 [STRUCTURAL] Case 5, guard 1/1, row 1/1: reduced SMT query
 [STRUCTURAL] Case 5/5 proved
 [STRUCTURAL] SAFE: initiation and 1-step preservation; 17 SMT queries
-[1;92m✔ SAFE: initial state and structural induction at k=1 are proved.[0m
+✔ SAFE: initial state and structural induction at k=1 are proved.
 
-[SOLVE] Solving time: 0.0201 seconds
+[SOLVE] Solving time: 0.0172 seconds
 
 SOLVER_RESULT=SAFE
 SCRIPT_EXIT_CODE=0
@@ -719,7 +719,7 @@ SCRIPT_EXIT_CODE=0
 RUNNING: 05_secure_baseline.sh
 ============================================================
 === 05_secure_baseline | joint_approval_on_start ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
@@ -734,19 +734,18 @@ RUNNING: 05_secure_baseline.sh
 [STRUCTURAL] Case 3/5 proved
 [STRUCTURAL] Checking case 4/5
 [STRUCTURAL] Case 4, guard 1/1
-[STRUCTURAL] Case 4, guard 1/1, row 1/1: full local SMT query
 [STRUCTURAL] Case 4/5 proved
 [STRUCTURAL] Checking case 5/5
 [STRUCTURAL] Case 5, guard 1/1
 [STRUCTURAL] Case 5/5 proved
-[STRUCTURAL] SAFE: initiation and 1-step preservation; 14 SMT queries
-[1;92m✔ SAFE: initial state and structural induction at k=1 are proved.[0m
+[STRUCTURAL] SAFE: initiation and 1-step preservation; 13 SMT queries
+✔ SAFE: initial state and structural induction at k=1 are proved.
 
-[SOLVE] Solving time: 0.0216 seconds
+[SOLVE] Solving time: 0.0121 seconds
 
 SOLVER_RESULT=SAFE
 === 05_secure_baseline | fresh_joint_approval_on_start ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
@@ -766,13 +765,13 @@ SOLVER_RESULT=SAFE
 [STRUCTURAL] Case 5, guard 1/1
 [STRUCTURAL] Case 5/5 proved
 [STRUCTURAL] SAFE: initiation and 1-step preservation; 14 SMT queries
-[1;92m✔ SAFE: initial state and structural induction at k=1 are proved.[0m
+✔ SAFE: initial state and structural induction at k=1 are proved.
 
-[SOLVE] Solving time: 0.0131 seconds
+[SOLVE] Solving time: 0.0113 seconds
 
 SOLVER_RESULT=SAFE
 === 05_secure_baseline | fresh_joint_approval_on_start_decomposed ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
@@ -792,21 +791,21 @@ SOLVER_RESULT=SAFE
 [STRUCTURAL] Case 5, guard 1/1
 [STRUCTURAL] Case 5/5 proved
 [STRUCTURAL] SAFE: initiation and 1-step preservation; 14 SMT queries
-[1;92m✔ SAFE: initial state and structural induction at k=1 are proved.[0m
+✔ SAFE: initial state and structural induction at k=1 are proved.
 
-[SOLVE] Solving time: 0.0132 seconds
+[SOLVE] Solving time: 0.0124 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
-[SOLVE] Solving time: 0.0000 seconds
+[SOLVE] Solving time: 0.0001 seconds
 
 SOLVER_RESULT=SAFE
 === 05_secure_baseline | approved_configuration_on_start ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
@@ -826,13 +825,13 @@ SOLVER_RESULT=SAFE
 [STRUCTURAL] Case 5, guard 1/1
 [STRUCTURAL] Case 5/5 proved
 [STRUCTURAL] SAFE: initiation and 1-step preservation; 10 SMT queries
-[1;92m✔ SAFE: initial state and structural induction at k=1 are proved.[0m
+✔ SAFE: initial state and structural induction at k=1 are proved.
 
-[SOLVE] Solving time: 0.0092 seconds
+[SOLVE] Solving time: 0.0086 seconds
 
 SOLVER_RESULT=SAFE
 === 05_secure_baseline | resource_capacity ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
@@ -856,9 +855,9 @@ SOLVER_RESULT=SAFE
 [STRUCTURAL] Case 5, guard 1/1, row 1/1: reduced SMT query
 [STRUCTURAL] Case 5/5 proved
 [STRUCTURAL] SAFE: initiation and 1-step preservation; 17 SMT queries
-[1;92m✔ SAFE: initial state and structural induction at k=1 are proved.[0m
+✔ SAFE: initial state and structural induction at k=1 are proved.
 
-[SOLVE] Solving time: 0.0171 seconds
+[SOLVE] Solving time: 0.0163 seconds
 
 SOLVER_RESULT=SAFE
 SCRIPT_EXIT_CODE=0
@@ -867,7 +866,7 @@ SCRIPT_EXIT_CODE=0
 RUNNING: 06_declare_approve_start.sh
 ============================================================
 === 06_declare_approve_start | joint_approval_on_start ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
@@ -882,19 +881,18 @@ RUNNING: 06_declare_approve_start.sh
 [STRUCTURAL] Case 3/5 proved
 [STRUCTURAL] Checking case 4/5
 [STRUCTURAL] Case 4, guard 1/1
-[STRUCTURAL] Case 4, guard 1/1, row 1/1: full local SMT query
 [STRUCTURAL] Case 4/5 proved
 [STRUCTURAL] Checking case 5/5
 [STRUCTURAL] Case 5, guard 1/1
 [STRUCTURAL] Case 5/5 proved
-[STRUCTURAL] SAFE: initiation and 1-step preservation; 14 SMT queries
-[1;92m✔ SAFE: initial state and structural induction at k=1 are proved.[0m
+[STRUCTURAL] SAFE: initiation and 1-step preservation; 13 SMT queries
+✔ SAFE: initial state and structural induction at k=1 are proved.
 
-[SOLVE] Solving time: 0.0229 seconds
+[SOLVE] Solving time: 0.0116 seconds
 
 SOLVER_RESULT=SAFE
 === 06_declare_approve_start | fresh_joint_approval_on_start ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
@@ -914,13 +912,13 @@ SOLVER_RESULT=SAFE
 [STRUCTURAL] Case 5, guard 1/1
 [STRUCTURAL] Case 5/5 proved
 [STRUCTURAL] SAFE: initiation and 1-step preservation; 14 SMT queries
-[1;92m✔ SAFE: initial state and structural induction at k=1 are proved.[0m
+✔ SAFE: initial state and structural induction at k=1 are proved.
 
-[SOLVE] Solving time: 0.0111 seconds
+[SOLVE] Solving time: 0.0144 seconds
 
 SOLVER_RESULT=SAFE
 === 06_declare_approve_start | fresh_joint_approval_on_start_decomposed ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
@@ -940,21 +938,21 @@ SOLVER_RESULT=SAFE
 [STRUCTURAL] Case 5, guard 1/1
 [STRUCTURAL] Case 5/5 proved
 [STRUCTURAL] SAFE: initiation and 1-step preservation; 14 SMT queries
-[1;92m✔ SAFE: initial state and structural induction at k=1 are proved.[0m
+✔ SAFE: initial state and structural induction at k=1 are proved.
 
-[SOLVE] Solving time: 0.0129 seconds
+[SOLVE] Solving time: 0.0125 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
 SOLVER_RESULT=SAFE
 === 06_declare_approve_start | approved_configuration_on_start ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
@@ -974,13 +972,13 @@ SOLVER_RESULT=SAFE
 [STRUCTURAL] Case 5, guard 1/1
 [STRUCTURAL] Case 5/5 proved
 [STRUCTURAL] SAFE: initiation and 1-step preservation; 10 SMT queries
-[1;92m✔ SAFE: initial state and structural induction at k=1 are proved.[0m
+✔ SAFE: initial state and structural induction at k=1 are proved.
 
-[SOLVE] Solving time: 0.0085 seconds
+[SOLVE] Solving time: 0.0089 seconds
 
 SOLVER_RESULT=SAFE
 === 06_declare_approve_start | resource_capacity ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
@@ -1004,9 +1002,9 @@ SOLVER_RESULT=SAFE
 [STRUCTURAL] Case 5, guard 1/1, row 1/1: reduced SMT query
 [STRUCTURAL] Case 5/5 proved
 [STRUCTURAL] SAFE: initiation and 1-step preservation; 17 SMT queries
-[1;92m✔ SAFE: initial state and structural induction at k=1 are proved.[0m
+✔ SAFE: initial state and structural induction at k=1 are proved.
 
-[SOLVE] Solving time: 0.0168 seconds
+[SOLVE] Solving time: 0.0165 seconds
 
 SOLVER_RESULT=SAFE
 SCRIPT_EXIT_CODE=0
@@ -1014,8 +1012,522 @@ SCRIPT_EXIT_CODE=0
 ============================================================
 RUNNING: 07_large_secure.sh
 ============================================================
+=== 07_large_secure | joint_approval_on_start_decomposed ===
+Verifying using BMC and k-induction ...
+[LEMMAS] Manual invariant candidates (not yet certified)
+[LEMMAS] Retained 6 candidates; removed 0.
+[K-IND] first k=1, increment=1, maximum k=1
+[STRUCTURAL V4] Initiation proved
+[STRUCTURAL] Checking case 1/5
+[STRUCTURAL] Case 1, guard 1/25
+[STRUCTURAL] Case 1, guard 2/25
+[STRUCTURAL] Case 1, guard 3/25
+[STRUCTURAL] Case 1, guard 4/25
+[STRUCTURAL] Case 1, guard 5/25
+[STRUCTURAL] Case 1, guard 6/25
+[STRUCTURAL] Case 1, guard 7/25
+[STRUCTURAL] Case 1, guard 8/25
+[STRUCTURAL] Case 1, guard 9/25
+[STRUCTURAL] Case 1, guard 10/25
+[STRUCTURAL] Case 1, guard 11/25
+[STRUCTURAL] Case 1, guard 12/25
+[STRUCTURAL] Case 1, guard 13/25
+[STRUCTURAL] Case 1, guard 14/25
+[STRUCTURAL] Case 1, guard 15/25
+[STRUCTURAL] Case 1, guard 16/25
+[STRUCTURAL] Case 1, guard 17/25
+[STRUCTURAL] Case 1, guard 18/25
+[STRUCTURAL] Case 1, guard 19/25
+[STRUCTURAL] Case 1, guard 20/25
+[STRUCTURAL] Case 1, guard 21/25
+[STRUCTURAL] Case 1, guard 22/25
+[STRUCTURAL] Case 1, guard 23/25
+[STRUCTURAL] Case 1, guard 24/25
+[STRUCTURAL] Case 1, guard 25/25
+[STRUCTURAL] Case 1/5 proved
+[STRUCTURAL] Checking case 2/5
+[STRUCTURAL] Case 2, guard 1/25
+[STRUCTURAL] Case 2, guard 2/25
+[STRUCTURAL] Case 2, guard 3/25
+[STRUCTURAL] Case 2, guard 4/25
+[STRUCTURAL] Case 2, guard 5/25
+[STRUCTURAL] Case 2, guard 6/25
+[STRUCTURAL] Case 2, guard 7/25
+[STRUCTURAL] Case 2, guard 8/25
+[STRUCTURAL] Case 2, guard 9/25
+[STRUCTURAL] Case 2, guard 10/25
+[STRUCTURAL] Case 2, guard 11/25
+[STRUCTURAL] Case 2, guard 12/25
+[STRUCTURAL] Case 2, guard 13/25
+[STRUCTURAL] Case 2, guard 14/25
+[STRUCTURAL] Case 2, guard 15/25
+[STRUCTURAL] Case 2, guard 16/25
+[STRUCTURAL] Case 2, guard 17/25
+[STRUCTURAL] Case 2, guard 18/25
+[STRUCTURAL] Case 2, guard 19/25
+[STRUCTURAL] Case 2, guard 20/25
+[STRUCTURAL] Case 2, guard 21/25
+[STRUCTURAL] Case 2, guard 22/25
+[STRUCTURAL] Case 2, guard 23/25
+[STRUCTURAL] Case 2, guard 24/25
+[STRUCTURAL] Case 2, guard 25/25
+[STRUCTURAL] Case 2/5 proved
+[STRUCTURAL] Checking case 3/5
+[STRUCTURAL] Case 3/5 proved
+[STRUCTURAL] Checking case 4/5
+[STRUCTURAL] Case 4, guard 1/25
+[STRUCTURAL] Case 4, guard 2/25
+[STRUCTURAL] Case 4, guard 3/25
+[STRUCTURAL] Case 4, guard 4/25
+[STRUCTURAL] Case 4, guard 5/25
+[STRUCTURAL] Case 4, guard 6/25
+[STRUCTURAL] Case 4, guard 7/25
+[STRUCTURAL] Case 4, guard 8/25
+[STRUCTURAL] Case 4, guard 9/25
+[STRUCTURAL] Case 4, guard 10/25
+[STRUCTURAL] Case 4, guard 11/25
+[STRUCTURAL] Case 4, guard 12/25
+[STRUCTURAL] Case 4, guard 13/25
+[STRUCTURAL] Case 4, guard 14/25
+[STRUCTURAL] Case 4, guard 15/25
+[STRUCTURAL] Case 4, guard 16/25
+[STRUCTURAL] Case 4, guard 17/25
+[STRUCTURAL] Case 4, guard 18/25
+[STRUCTURAL] Case 4, guard 19/25
+[STRUCTURAL] Case 4, guard 20/25
+[STRUCTURAL] Case 4, guard 21/25
+[STRUCTURAL] Case 4, guard 22/25
+[STRUCTURAL] Case 4, guard 23/25
+[STRUCTURAL] Case 4, guard 24/25
+[STRUCTURAL] Case 4, guard 25/25
+[STRUCTURAL] Case 4/5 proved
+[STRUCTURAL] Checking case 5/5
+[STRUCTURAL] Case 5, guard 1/25
+[STRUCTURAL] Case 5, guard 2/25
+[STRUCTURAL] Case 5, guard 3/25
+[STRUCTURAL] Case 5, guard 4/25
+[STRUCTURAL] Case 5, guard 5/25
+[STRUCTURAL] Case 5, guard 6/25
+[STRUCTURAL] Case 5, guard 7/25
+[STRUCTURAL] Case 5, guard 8/25
+[STRUCTURAL] Case 5, guard 9/25
+[STRUCTURAL] Case 5, guard 10/25
+[STRUCTURAL] Case 5, guard 11/25
+[STRUCTURAL] Case 5, guard 12/25
+[STRUCTURAL] Case 5, guard 13/25
+[STRUCTURAL] Case 5, guard 14/25
+[STRUCTURAL] Case 5, guard 15/25
+[STRUCTURAL] Case 5, guard 16/25
+[STRUCTURAL] Case 5, guard 17/25
+[STRUCTURAL] Case 5, guard 18/25
+[STRUCTURAL] Case 5, guard 19/25
+[STRUCTURAL] Case 5, guard 20/25
+[STRUCTURAL] Case 5, guard 21/25
+[STRUCTURAL] Case 5, guard 22/25
+[STRUCTURAL] Case 5, guard 23/25
+[STRUCTURAL] Case 5, guard 24/25
+[STRUCTURAL] Case 5, guard 25/25
+[STRUCTURAL] Case 5/5 proved
+[STRUCTURAL] SAFE: initiation and 1-step preservation; 351 SMT queries
+✔ SAFE: initial state and structural induction at k=1 are proved.
+
+[SOLVE] Solving time: 11.5197 seconds
+
+Verifying using BMC and k-induction ...
+[LEMMAS] Manual invariant candidates (not yet certified)
+[LEMMAS] Retained 6 candidates; removed 0.
+[K-IND] first k=1, increment=1, maximum k=1
+✔ SAFE: covered by the certified structural proof.
+
+[SOLVE] Solving time: 0.0000 seconds
+
+Verifying using BMC and k-induction ...
+[LEMMAS] Manual invariant candidates (not yet certified)
+[LEMMAS] Retained 6 candidates; removed 0.
+[K-IND] first k=1, increment=1, maximum k=1
+✔ SAFE: covered by the certified structural proof.
+
+[SOLVE] Solving time: 0.0000 seconds
+
+Verifying using BMC and k-induction ...
+[LEMMAS] Manual invariant candidates (not yet certified)
+[LEMMAS] Retained 6 candidates; removed 0.
+[K-IND] first k=1, increment=1, maximum k=1
+✔ SAFE: covered by the certified structural proof.
+
+[SOLVE] Solving time: 0.0000 seconds
+
+Verifying using BMC and k-induction ...
+[LEMMAS] Manual invariant candidates (not yet certified)
+[LEMMAS] Retained 6 candidates; removed 0.
+[K-IND] first k=1, increment=1, maximum k=1
+✔ SAFE: covered by the certified structural proof.
+
+[SOLVE] Solving time: 0.0000 seconds
+
+Verifying using BMC and k-induction ...
+[LEMMAS] Manual invariant candidates (not yet certified)
+[LEMMAS] Retained 6 candidates; removed 0.
+[K-IND] first k=1, increment=1, maximum k=1
+✔ SAFE: covered by the certified structural proof.
+
+[SOLVE] Solving time: 0.0000 seconds
+
+Verifying using BMC and k-induction ...
+[LEMMAS] Manual invariant candidates (not yet certified)
+[LEMMAS] Retained 6 candidates; removed 0.
+[K-IND] first k=1, increment=1, maximum k=1
+✔ SAFE: covered by the certified structural proof.
+
+[SOLVE] Solving time: 0.0000 seconds
+
+Verifying using BMC and k-induction ...
+[LEMMAS] Manual invariant candidates (not yet certified)
+[LEMMAS] Retained 6 candidates; removed 0.
+[K-IND] first k=1, increment=1, maximum k=1
+✔ SAFE: covered by the certified structural proof.
+
+[SOLVE] Solving time: 0.0000 seconds
+
+Verifying using BMC and k-induction ...
+[LEMMAS] Manual invariant candidates (not yet certified)
+[LEMMAS] Retained 6 candidates; removed 0.
+[K-IND] first k=1, increment=1, maximum k=1
+✔ SAFE: covered by the certified structural proof.
+
+[SOLVE] Solving time: 0.0000 seconds
+
+Verifying using BMC and k-induction ...
+[LEMMAS] Manual invariant candidates (not yet certified)
+[LEMMAS] Retained 6 candidates; removed 0.
+[K-IND] first k=1, increment=1, maximum k=1
+✔ SAFE: covered by the certified structural proof.
+
+[SOLVE] Solving time: 0.0000 seconds
+
+Verifying using BMC and k-induction ...
+[LEMMAS] Manual invariant candidates (not yet certified)
+[LEMMAS] Retained 6 candidates; removed 0.
+[K-IND] first k=1, increment=1, maximum k=1
+✔ SAFE: covered by the certified structural proof.
+
+[SOLVE] Solving time: 0.0000 seconds
+
+Verifying using BMC and k-induction ...
+[LEMMAS] Manual invariant candidates (not yet certified)
+[LEMMAS] Retained 6 candidates; removed 0.
+[K-IND] first k=1, increment=1, maximum k=1
+✔ SAFE: covered by the certified structural proof.
+
+[SOLVE] Solving time: 0.0000 seconds
+
+Verifying using BMC and k-induction ...
+[LEMMAS] Manual invariant candidates (not yet certified)
+[LEMMAS] Retained 6 candidates; removed 0.
+[K-IND] first k=1, increment=1, maximum k=1
+✔ SAFE: covered by the certified structural proof.
+
+[SOLVE] Solving time: 0.0000 seconds
+
+Verifying using BMC and k-induction ...
+[LEMMAS] Manual invariant candidates (not yet certified)
+[LEMMAS] Retained 6 candidates; removed 0.
+[K-IND] first k=1, increment=1, maximum k=1
+✔ SAFE: covered by the certified structural proof.
+
+[SOLVE] Solving time: 0.0000 seconds
+
+Verifying using BMC and k-induction ...
+[LEMMAS] Manual invariant candidates (not yet certified)
+[LEMMAS] Retained 6 candidates; removed 0.
+[K-IND] first k=1, increment=1, maximum k=1
+✔ SAFE: covered by the certified structural proof.
+
+[SOLVE] Solving time: 0.0000 seconds
+
+Verifying using BMC and k-induction ...
+[LEMMAS] Manual invariant candidates (not yet certified)
+[LEMMAS] Retained 6 candidates; removed 0.
+[K-IND] first k=1, increment=1, maximum k=1
+✔ SAFE: covered by the certified structural proof.
+
+[SOLVE] Solving time: 0.0000 seconds
+
+Verifying using BMC and k-induction ...
+[LEMMAS] Manual invariant candidates (not yet certified)
+[LEMMAS] Retained 6 candidates; removed 0.
+[K-IND] first k=1, increment=1, maximum k=1
+✔ SAFE: covered by the certified structural proof.
+
+[SOLVE] Solving time: 0.0000 seconds
+
+Verifying using BMC and k-induction ...
+[LEMMAS] Manual invariant candidates (not yet certified)
+[LEMMAS] Retained 6 candidates; removed 0.
+[K-IND] first k=1, increment=1, maximum k=1
+✔ SAFE: covered by the certified structural proof.
+
+[SOLVE] Solving time: 0.0000 seconds
+
+Verifying using BMC and k-induction ...
+[LEMMAS] Manual invariant candidates (not yet certified)
+[LEMMAS] Retained 6 candidates; removed 0.
+[K-IND] first k=1, increment=1, maximum k=1
+✔ SAFE: covered by the certified structural proof.
+
+[SOLVE] Solving time: 0.0000 seconds
+
+Verifying using BMC and k-induction ...
+[LEMMAS] Manual invariant candidates (not yet certified)
+[LEMMAS] Retained 6 candidates; removed 0.
+[K-IND] first k=1, increment=1, maximum k=1
+✔ SAFE: covered by the certified structural proof.
+
+[SOLVE] Solving time: 0.0000 seconds
+
+Verifying using BMC and k-induction ...
+[LEMMAS] Manual invariant candidates (not yet certified)
+[LEMMAS] Retained 6 candidates; removed 0.
+[K-IND] first k=1, increment=1, maximum k=1
+✔ SAFE: covered by the certified structural proof.
+
+[SOLVE] Solving time: 0.0000 seconds
+
+Verifying using BMC and k-induction ...
+[LEMMAS] Manual invariant candidates (not yet certified)
+[LEMMAS] Retained 6 candidates; removed 0.
+[K-IND] first k=1, increment=1, maximum k=1
+✔ SAFE: covered by the certified structural proof.
+
+[SOLVE] Solving time: 0.0000 seconds
+
+Verifying using BMC and k-induction ...
+[LEMMAS] Manual invariant candidates (not yet certified)
+[LEMMAS] Retained 6 candidates; removed 0.
+[K-IND] first k=1, increment=1, maximum k=1
+✔ SAFE: covered by the certified structural proof.
+
+[SOLVE] Solving time: 0.0000 seconds
+
+Verifying using BMC and k-induction ...
+[LEMMAS] Manual invariant candidates (not yet certified)
+[LEMMAS] Retained 6 candidates; removed 0.
+[K-IND] first k=1, increment=1, maximum k=1
+✔ SAFE: covered by the certified structural proof.
+
+[SOLVE] Solving time: 0.0000 seconds
+
+Verifying using BMC and k-induction ...
+[LEMMAS] Manual invariant candidates (not yet certified)
+[LEMMAS] Retained 6 candidates; removed 0.
+[K-IND] first k=1, increment=1, maximum k=1
+✔ SAFE: covered by the certified structural proof.
+
+[SOLVE] Solving time: 0.0000 seconds
+
+Verifying using BMC and k-induction ...
+[LEMMAS] Manual invariant candidates (not yet certified)
+[LEMMAS] Retained 6 candidates; removed 0.
+[K-IND] first k=1, increment=1, maximum k=1
+✔ SAFE: covered by the certified structural proof.
+
+[SOLVE] Solving time: 0.0000 seconds
+
+Verifying using BMC and k-induction ...
+[LEMMAS] Manual invariant candidates (not yet certified)
+[LEMMAS] Retained 6 candidates; removed 0.
+[K-IND] first k=1, increment=1, maximum k=1
+✔ SAFE: covered by the certified structural proof.
+
+[SOLVE] Solving time: 0.0000 seconds
+
+Verifying using BMC and k-induction ...
+[LEMMAS] Manual invariant candidates (not yet certified)
+[LEMMAS] Retained 6 candidates; removed 0.
+[K-IND] first k=1, increment=1, maximum k=1
+✔ SAFE: covered by the certified structural proof.
+
+[SOLVE] Solving time: 0.0000 seconds
+
+Verifying using BMC and k-induction ...
+[LEMMAS] Manual invariant candidates (not yet certified)
+[LEMMAS] Retained 6 candidates; removed 0.
+[K-IND] first k=1, increment=1, maximum k=1
+✔ SAFE: covered by the certified structural proof.
+
+[SOLVE] Solving time: 0.0000 seconds
+
+Verifying using BMC and k-induction ...
+[LEMMAS] Manual invariant candidates (not yet certified)
+[LEMMAS] Retained 6 candidates; removed 0.
+[K-IND] first k=1, increment=1, maximum k=1
+✔ SAFE: covered by the certified structural proof.
+
+[SOLVE] Solving time: 0.0000 seconds
+
+Verifying using BMC and k-induction ...
+[LEMMAS] Manual invariant candidates (not yet certified)
+[LEMMAS] Retained 6 candidates; removed 0.
+[K-IND] first k=1, increment=1, maximum k=1
+✔ SAFE: covered by the certified structural proof.
+
+[SOLVE] Solving time: 0.0000 seconds
+
+Verifying using BMC and k-induction ...
+[LEMMAS] Manual invariant candidates (not yet certified)
+[LEMMAS] Retained 6 candidates; removed 0.
+[K-IND] first k=1, increment=1, maximum k=1
+✔ SAFE: covered by the certified structural proof.
+
+[SOLVE] Solving time: 0.0000 seconds
+
+Verifying using BMC and k-induction ...
+[LEMMAS] Manual invariant candidates (not yet certified)
+[LEMMAS] Retained 6 candidates; removed 0.
+[K-IND] first k=1, increment=1, maximum k=1
+✔ SAFE: covered by the certified structural proof.
+
+[SOLVE] Solving time: 0.0000 seconds
+
+Verifying using BMC and k-induction ...
+[LEMMAS] Manual invariant candidates (not yet certified)
+[LEMMAS] Retained 6 candidates; removed 0.
+[K-IND] first k=1, increment=1, maximum k=1
+✔ SAFE: covered by the certified structural proof.
+
+[SOLVE] Solving time: 0.0000 seconds
+
+Verifying using BMC and k-induction ...
+[LEMMAS] Manual invariant candidates (not yet certified)
+[LEMMAS] Retained 6 candidates; removed 0.
+[K-IND] first k=1, increment=1, maximum k=1
+✔ SAFE: covered by the certified structural proof.
+
+[SOLVE] Solving time: 0.0000 seconds
+
+Verifying using BMC and k-induction ...
+[LEMMAS] Manual invariant candidates (not yet certified)
+[LEMMAS] Retained 6 candidates; removed 0.
+[K-IND] first k=1, increment=1, maximum k=1
+✔ SAFE: covered by the certified structural proof.
+
+[SOLVE] Solving time: 0.0000 seconds
+
+Verifying using BMC and k-induction ...
+[LEMMAS] Manual invariant candidates (not yet certified)
+[LEMMAS] Retained 6 candidates; removed 0.
+[K-IND] first k=1, increment=1, maximum k=1
+✔ SAFE: covered by the certified structural proof.
+
+[SOLVE] Solving time: 0.0000 seconds
+
+Verifying using BMC and k-induction ...
+[LEMMAS] Manual invariant candidates (not yet certified)
+[LEMMAS] Retained 6 candidates; removed 0.
+[K-IND] first k=1, increment=1, maximum k=1
+✔ SAFE: covered by the certified structural proof.
+
+[SOLVE] Solving time: 0.0000 seconds
+
+Verifying using BMC and k-induction ...
+[LEMMAS] Manual invariant candidates (not yet certified)
+[LEMMAS] Retained 6 candidates; removed 0.
+[K-IND] first k=1, increment=1, maximum k=1
+✔ SAFE: covered by the certified structural proof.
+
+[SOLVE] Solving time: 0.0000 seconds
+
+Verifying using BMC and k-induction ...
+[LEMMAS] Manual invariant candidates (not yet certified)
+[LEMMAS] Retained 6 candidates; removed 0.
+[K-IND] first k=1, increment=1, maximum k=1
+✔ SAFE: covered by the certified structural proof.
+
+[SOLVE] Solving time: 0.0000 seconds
+
+Verifying using BMC and k-induction ...
+[LEMMAS] Manual invariant candidates (not yet certified)
+[LEMMAS] Retained 6 candidates; removed 0.
+[K-IND] first k=1, increment=1, maximum k=1
+✔ SAFE: covered by the certified structural proof.
+
+[SOLVE] Solving time: 0.0000 seconds
+
+Verifying using BMC and k-induction ...
+[LEMMAS] Manual invariant candidates (not yet certified)
+[LEMMAS] Retained 6 candidates; removed 0.
+[K-IND] first k=1, increment=1, maximum k=1
+✔ SAFE: covered by the certified structural proof.
+
+[SOLVE] Solving time: 0.0000 seconds
+
+Verifying using BMC and k-induction ...
+[LEMMAS] Manual invariant candidates (not yet certified)
+[LEMMAS] Retained 6 candidates; removed 0.
+[K-IND] first k=1, increment=1, maximum k=1
+✔ SAFE: covered by the certified structural proof.
+
+[SOLVE] Solving time: 0.0000 seconds
+
+Verifying using BMC and k-induction ...
+[LEMMAS] Manual invariant candidates (not yet certified)
+[LEMMAS] Retained 6 candidates; removed 0.
+[K-IND] first k=1, increment=1, maximum k=1
+✔ SAFE: covered by the certified structural proof.
+
+[SOLVE] Solving time: 0.0000 seconds
+
+Verifying using BMC and k-induction ...
+[LEMMAS] Manual invariant candidates (not yet certified)
+[LEMMAS] Retained 6 candidates; removed 0.
+[K-IND] first k=1, increment=1, maximum k=1
+✔ SAFE: covered by the certified structural proof.
+
+[SOLVE] Solving time: 0.0000 seconds
+
+Verifying using BMC and k-induction ...
+[LEMMAS] Manual invariant candidates (not yet certified)
+[LEMMAS] Retained 6 candidates; removed 0.
+[K-IND] first k=1, increment=1, maximum k=1
+✔ SAFE: covered by the certified structural proof.
+
+[SOLVE] Solving time: 0.0000 seconds
+
+Verifying using BMC and k-induction ...
+[LEMMAS] Manual invariant candidates (not yet certified)
+[LEMMAS] Retained 6 candidates; removed 0.
+[K-IND] first k=1, increment=1, maximum k=1
+✔ SAFE: covered by the certified structural proof.
+
+[SOLVE] Solving time: 0.0000 seconds
+
+Verifying using BMC and k-induction ...
+[LEMMAS] Manual invariant candidates (not yet certified)
+[LEMMAS] Retained 6 candidates; removed 0.
+[K-IND] first k=1, increment=1, maximum k=1
+✔ SAFE: covered by the certified structural proof.
+
+[SOLVE] Solving time: 0.0000 seconds
+
+Verifying using BMC and k-induction ...
+[LEMMAS] Manual invariant candidates (not yet certified)
+[LEMMAS] Retained 6 candidates; removed 0.
+[K-IND] first k=1, increment=1, maximum k=1
+✔ SAFE: covered by the certified structural proof.
+
+[SOLVE] Solving time: 0.0000 seconds
+
+Verifying using BMC and k-induction ...
+[LEMMAS] Manual invariant candidates (not yet certified)
+[LEMMAS] Retained 6 candidates; removed 0.
+[K-IND] first k=1, increment=1, maximum k=1
+✔ SAFE: covered by the certified structural proof.
+
+[SOLVE] Solving time: 0.0000 seconds
+
+SOLVER_RESULT=SAFE
 === 07_large_secure | fresh_joint_approval_on_start_decomposed ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
@@ -1131,405 +1643,405 @@ RUNNING: 07_large_secure.sh
 [STRUCTURAL] Case 5, guard 25/25
 [STRUCTURAL] Case 5/5 proved
 [STRUCTURAL] SAFE: initiation and 1-step preservation; 376 SMT queries
-[1;92m✔ SAFE: initial state and structural induction at k=1 are proved.[0m
+✔ SAFE: initial state and structural induction at k=1 are proved.
 
-[SOLVE] Solving time: 12.1468 seconds
+[SOLVE] Solving time: 10.9359 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
 SOLVER_RESULT=SAFE
 === 07_large_secure | approved_configuration_on_start ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
@@ -1645,13 +2157,13 @@ SOLVER_RESULT=SAFE
 [STRUCTURAL] Case 5, guard 25/25
 [STRUCTURAL] Case 5/5 proved
 [STRUCTURAL] SAFE: initiation and 1-step preservation; 226 SMT queries
-[1;92m✔ SAFE: initial state and structural induction at k=1 are proved.[0m
+✔ SAFE: initial state and structural induction at k=1 are proved.
 
-[SOLVE] Solving time: 1.1543 seconds
+[SOLVE] Solving time: 1.1339 seconds
 
 SOLVER_RESULT=SAFE
 === 07_large_secure | resource_capacity ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
@@ -1867,13 +2379,13 @@ SOLVER_RESULT=SAFE
 [STRUCTURAL] Case 5, guard 25/25, row 1/1: full local SMT query
 [STRUCTURAL] Case 5/5 proved
 [STRUCTURAL] SAFE: initiation and 1-step preservation; 401 SMT queries
-[1;92m✔ SAFE: initial state and structural induction at k=1 are proved.[0m
+✔ SAFE: initial state and structural induction at k=1 are proved.
 
-[SOLVE] Solving time: 70.1917 seconds
+[SOLVE] Solving time: 69.3436 seconds
 
 SOLVER_RESULT=SAFE
 === 07_large_secure | fresh_joint_approval_on_start ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
@@ -1989,165 +2501,13 @@ SOLVER_RESULT=SAFE
 [STRUCTURAL] Case 5, guard 25/25
 [STRUCTURAL] Case 5/5 proved
 [STRUCTURAL] SAFE: initiation and 1-step preservation; 376 SMT queries
-[1;92m✔ SAFE: initial state and structural induction at k=1 are proved.[0m
+✔ SAFE: initial state and structural induction at k=1 are proved.
 
-[SOLVE] Solving time: 8.9351 seconds
+[SOLVE] Solving time: 9.9209 seconds
 
 SOLVER_RESULT=SAFE
 === 07_large_secure | joint_approval_on_start ===
-[1mVerifying using BMC and k-induction ...[0m
-[LEMMAS] Manual invariant candidates (not yet certified)
-[LEMMAS] Retained 6 candidates; removed 0.
-[K-IND] first k=1, increment=1, maximum k=1
-[STRUCTURAL V4] Initiation proved
-[STRUCTURAL] Checking case 1/5
-[STRUCTURAL] Case 1, guard 1/25
-[STRUCTURAL] Case 1, guard 2/25
-[STRUCTURAL] Case 1, guard 3/25
-[STRUCTURAL] Case 1, guard 4/25
-[STRUCTURAL] Case 1, guard 5/25
-[STRUCTURAL] Case 1, guard 6/25
-[STRUCTURAL] Case 1, guard 7/25
-[STRUCTURAL] Case 1, guard 8/25
-[STRUCTURAL] Case 1, guard 9/25
-[STRUCTURAL] Case 1, guard 10/25
-[STRUCTURAL] Case 1, guard 11/25
-[STRUCTURAL] Case 1, guard 12/25
-[STRUCTURAL] Case 1, guard 13/25
-[STRUCTURAL] Case 1, guard 14/25
-[STRUCTURAL] Case 1, guard 15/25
-[STRUCTURAL] Case 1, guard 16/25
-[STRUCTURAL] Case 1, guard 17/25
-[STRUCTURAL] Case 1, guard 18/25
-[STRUCTURAL] Case 1, guard 19/25
-[STRUCTURAL] Case 1, guard 20/25
-[STRUCTURAL] Case 1, guard 21/25
-[STRUCTURAL] Case 1, guard 22/25
-[STRUCTURAL] Case 1, guard 23/25
-[STRUCTURAL] Case 1, guard 24/25
-[STRUCTURAL] Case 1, guard 25/25
-[STRUCTURAL] Case 1/5 proved
-[STRUCTURAL] Checking case 2/5
-[STRUCTURAL] Case 2, guard 1/25
-[STRUCTURAL] Case 2, guard 2/25
-[STRUCTURAL] Case 2, guard 3/25
-[STRUCTURAL] Case 2, guard 4/25
-[STRUCTURAL] Case 2, guard 5/25
-[STRUCTURAL] Case 2, guard 6/25
-[STRUCTURAL] Case 2, guard 7/25
-[STRUCTURAL] Case 2, guard 8/25
-[STRUCTURAL] Case 2, guard 9/25
-[STRUCTURAL] Case 2, guard 10/25
-[STRUCTURAL] Case 2, guard 11/25
-[STRUCTURAL] Case 2, guard 12/25
-[STRUCTURAL] Case 2, guard 13/25
-[STRUCTURAL] Case 2, guard 14/25
-[STRUCTURAL] Case 2, guard 15/25
-[STRUCTURAL] Case 2, guard 16/25
-[STRUCTURAL] Case 2, guard 17/25
-[STRUCTURAL] Case 2, guard 18/25
-[STRUCTURAL] Case 2, guard 19/25
-[STRUCTURAL] Case 2, guard 20/25
-[STRUCTURAL] Case 2, guard 21/25
-[STRUCTURAL] Case 2, guard 22/25
-[STRUCTURAL] Case 2, guard 23/25
-[STRUCTURAL] Case 2, guard 24/25
-[STRUCTURAL] Case 2, guard 25/25
-[STRUCTURAL] Case 2/5 proved
-[STRUCTURAL] Checking case 3/5
-[STRUCTURAL] Case 3/5 proved
-[STRUCTURAL] Checking case 4/5
-[STRUCTURAL] Case 4, guard 1/25
-[STRUCTURAL] Case 4, guard 1/25, row 1/25: reduced SMT query
-[STRUCTURAL] Case 4, guard 2/25
-[STRUCTURAL] Case 4, guard 2/25, row 2/25: reduced SMT query
-[STRUCTURAL] Case 4, guard 3/25
-[STRUCTURAL] Case 4, guard 3/25, row 3/25: reduced SMT query
-[STRUCTURAL] Case 4, guard 4/25
-[STRUCTURAL] Case 4, guard 4/25, row 4/25: reduced SMT query
-[STRUCTURAL] Case 4, guard 5/25
-[STRUCTURAL] Case 4, guard 5/25, row 5/25: reduced SMT query
-[STRUCTURAL] Case 4, guard 6/25
-[STRUCTURAL] Case 4, guard 6/25, row 6/25: reduced SMT query
-[STRUCTURAL] Case 4, guard 7/25
-[STRUCTURAL] Case 4, guard 7/25, row 7/25: reduced SMT query
-[STRUCTURAL] Case 4, guard 8/25
-[STRUCTURAL] Case 4, guard 8/25, row 8/25: reduced SMT query
-[STRUCTURAL] Case 4, guard 9/25
-[STRUCTURAL] Case 4, guard 9/25, row 9/25: reduced SMT query
-[STRUCTURAL] Case 4, guard 10/25
-[STRUCTURAL] Case 4, guard 10/25, row 10/25: reduced SMT query
-[STRUCTURAL] Case 4, guard 11/25
-[STRUCTURAL] Case 4, guard 11/25, row 11/25: reduced SMT query
-[STRUCTURAL] Case 4, guard 12/25
-[STRUCTURAL] Case 4, guard 12/25, row 12/25: reduced SMT query
-[STRUCTURAL] Case 4, guard 13/25
-[STRUCTURAL] Case 4, guard 13/25, row 13/25: reduced SMT query
-[STRUCTURAL] Case 4, guard 14/25
-[STRUCTURAL] Case 4, guard 14/25, row 14/25: reduced SMT query
-[STRUCTURAL] Case 4, guard 15/25
-[STRUCTURAL] Case 4, guard 15/25, row 15/25: reduced SMT query
-[STRUCTURAL] Case 4, guard 16/25
-[STRUCTURAL] Case 4, guard 16/25, row 16/25: reduced SMT query
-[STRUCTURAL] Case 4, guard 17/25
-[STRUCTURAL] Case 4, guard 17/25, row 17/25: reduced SMT query
-[STRUCTURAL] Case 4, guard 18/25
-[STRUCTURAL] Case 4, guard 18/25, row 18/25: reduced SMT query
-[STRUCTURAL] Case 4, guard 19/25
-[STRUCTURAL] Case 4, guard 19/25, row 19/25: reduced SMT query
-[STRUCTURAL] Case 4, guard 20/25
-[STRUCTURAL] Case 4, guard 20/25, row 20/25: reduced SMT query
-[STRUCTURAL] Case 4, guard 21/25
-[STRUCTURAL] Case 4, guard 21/25, row 21/25: reduced SMT query
-[STRUCTURAL] Case 4, guard 22/25
-[STRUCTURAL] Case 4, guard 22/25, row 22/25: reduced SMT query
-[STRUCTURAL] Case 4, guard 23/25
-[STRUCTURAL] Case 4, guard 23/25, row 23/25: reduced SMT query
-[STRUCTURAL] Case 4, guard 24/25
-[STRUCTURAL] Case 4, guard 24/25, row 24/25: reduced SMT query
-[STRUCTURAL] Case 4, guard 25/25
-[STRUCTURAL] Case 4, guard 25/25, row 25/25: reduced SMT query
-[STRUCTURAL] Case 4/5 proved
-[STRUCTURAL] Checking case 5/5
-[STRUCTURAL] Case 5, guard 1/25
-[STRUCTURAL] Case 5, guard 2/25
-[STRUCTURAL] Case 5, guard 3/25
-[STRUCTURAL] Case 5, guard 4/25
-[STRUCTURAL] Case 5, guard 5/25
-[STRUCTURAL] Case 5, guard 6/25
-[STRUCTURAL] Case 5, guard 7/25
-[STRUCTURAL] Case 5, guard 8/25
-[STRUCTURAL] Case 5, guard 9/25
-[STRUCTURAL] Case 5, guard 10/25
-[STRUCTURAL] Case 5, guard 11/25
-[STRUCTURAL] Case 5, guard 12/25
-[STRUCTURAL] Case 5, guard 13/25
-[STRUCTURAL] Case 5, guard 14/25
-[STRUCTURAL] Case 5, guard 15/25
-[STRUCTURAL] Case 5, guard 16/25
-[STRUCTURAL] Case 5, guard 17/25
-[STRUCTURAL] Case 5, guard 18/25
-[STRUCTURAL] Case 5, guard 19/25
-[STRUCTURAL] Case 5, guard 20/25
-[STRUCTURAL] Case 5, guard 21/25
-[STRUCTURAL] Case 5, guard 22/25
-[STRUCTURAL] Case 5, guard 23/25
-[STRUCTURAL] Case 5, guard 24/25
-[STRUCTURAL] Case 5, guard 25/25
-[STRUCTURAL] Case 5/5 proved
-[STRUCTURAL] SAFE: initiation and 1-step preservation; 376 SMT queries
-[1;92m✔ SAFE: initial state and structural induction at k=1 are proved.[0m
-
-[SOLVE] Solving time: 469.1422 seconds
-
-SOLVER_RESULT=SAFE
-SCRIPT_EXIT_CODE=0
-
-============================================================
-RUNNING: 08_large_stale_approval.sh
-============================================================
-=== 08_large_stale_approval | joint_approval_on_start ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
@@ -2263,21 +2623,148 @@ RUNNING: 08_large_stale_approval.sh
 [STRUCTURAL] Case 5, guard 25/25
 [STRUCTURAL] Case 5/5 proved
 [STRUCTURAL] SAFE: initiation and 1-step preservation; 351 SMT queries
-[1;92m✔ SAFE: initial state and structural induction at k=1 are proved.[0m
+✔ SAFE: initial state and structural induction at k=1 are proved.
 
-[SOLVE] Solving time: 8.9335 seconds
+[SOLVE] Solving time: 10.3089 seconds
+
+SOLVER_RESULT=SAFE
+SCRIPT_EXIT_CODE=0
+
+============================================================
+RUNNING: 08_large_stale_approval.sh
+============================================================
+=== 08_large_stale_approval | joint_approval_on_start ===
+Verifying using BMC and k-induction ...
+[LEMMAS] Manual invariant candidates (not yet certified)
+[LEMMAS] Retained 6 candidates; removed 0.
+[K-IND] first k=1, increment=1, maximum k=1
+[STRUCTURAL V4] Initiation proved
+[STRUCTURAL] Checking case 1/5
+[STRUCTURAL] Case 1, guard 1/25
+[STRUCTURAL] Case 1, guard 2/25
+[STRUCTURAL] Case 1, guard 3/25
+[STRUCTURAL] Case 1, guard 4/25
+[STRUCTURAL] Case 1, guard 5/25
+[STRUCTURAL] Case 1, guard 6/25
+[STRUCTURAL] Case 1, guard 7/25
+[STRUCTURAL] Case 1, guard 8/25
+[STRUCTURAL] Case 1, guard 9/25
+[STRUCTURAL] Case 1, guard 10/25
+[STRUCTURAL] Case 1, guard 11/25
+[STRUCTURAL] Case 1, guard 12/25
+[STRUCTURAL] Case 1, guard 13/25
+[STRUCTURAL] Case 1, guard 14/25
+[STRUCTURAL] Case 1, guard 15/25
+[STRUCTURAL] Case 1, guard 16/25
+[STRUCTURAL] Case 1, guard 17/25
+[STRUCTURAL] Case 1, guard 18/25
+[STRUCTURAL] Case 1, guard 19/25
+[STRUCTURAL] Case 1, guard 20/25
+[STRUCTURAL] Case 1, guard 21/25
+[STRUCTURAL] Case 1, guard 22/25
+[STRUCTURAL] Case 1, guard 23/25
+[STRUCTURAL] Case 1, guard 24/25
+[STRUCTURAL] Case 1, guard 25/25
+[STRUCTURAL] Case 1/5 proved
+[STRUCTURAL] Checking case 2/5
+[STRUCTURAL] Case 2, guard 1/25
+[STRUCTURAL] Case 2, guard 2/25
+[STRUCTURAL] Case 2, guard 3/25
+[STRUCTURAL] Case 2, guard 4/25
+[STRUCTURAL] Case 2, guard 5/25
+[STRUCTURAL] Case 2, guard 6/25
+[STRUCTURAL] Case 2, guard 7/25
+[STRUCTURAL] Case 2, guard 8/25
+[STRUCTURAL] Case 2, guard 9/25
+[STRUCTURAL] Case 2, guard 10/25
+[STRUCTURAL] Case 2, guard 11/25
+[STRUCTURAL] Case 2, guard 12/25
+[STRUCTURAL] Case 2, guard 13/25
+[STRUCTURAL] Case 2, guard 14/25
+[STRUCTURAL] Case 2, guard 15/25
+[STRUCTURAL] Case 2, guard 16/25
+[STRUCTURAL] Case 2, guard 17/25
+[STRUCTURAL] Case 2, guard 18/25
+[STRUCTURAL] Case 2, guard 19/25
+[STRUCTURAL] Case 2, guard 20/25
+[STRUCTURAL] Case 2, guard 21/25
+[STRUCTURAL] Case 2, guard 22/25
+[STRUCTURAL] Case 2, guard 23/25
+[STRUCTURAL] Case 2, guard 24/25
+[STRUCTURAL] Case 2, guard 25/25
+[STRUCTURAL] Case 2/5 proved
+[STRUCTURAL] Checking case 3/5
+[STRUCTURAL] Case 3/5 proved
+[STRUCTURAL] Checking case 4/5
+[STRUCTURAL] Case 4, guard 1/25
+[STRUCTURAL] Case 4, guard 2/25
+[STRUCTURAL] Case 4, guard 3/25
+[STRUCTURAL] Case 4, guard 4/25
+[STRUCTURAL] Case 4, guard 5/25
+[STRUCTURAL] Case 4, guard 6/25
+[STRUCTURAL] Case 4, guard 7/25
+[STRUCTURAL] Case 4, guard 8/25
+[STRUCTURAL] Case 4, guard 9/25
+[STRUCTURAL] Case 4, guard 10/25
+[STRUCTURAL] Case 4, guard 11/25
+[STRUCTURAL] Case 4, guard 12/25
+[STRUCTURAL] Case 4, guard 13/25
+[STRUCTURAL] Case 4, guard 14/25
+[STRUCTURAL] Case 4, guard 15/25
+[STRUCTURAL] Case 4, guard 16/25
+[STRUCTURAL] Case 4, guard 17/25
+[STRUCTURAL] Case 4, guard 18/25
+[STRUCTURAL] Case 4, guard 19/25
+[STRUCTURAL] Case 4, guard 20/25
+[STRUCTURAL] Case 4, guard 21/25
+[STRUCTURAL] Case 4, guard 22/25
+[STRUCTURAL] Case 4, guard 23/25
+[STRUCTURAL] Case 4, guard 24/25
+[STRUCTURAL] Case 4, guard 25/25
+[STRUCTURAL] Case 4/5 proved
+[STRUCTURAL] Checking case 5/5
+[STRUCTURAL] Case 5, guard 1/25
+[STRUCTURAL] Case 5, guard 2/25
+[STRUCTURAL] Case 5, guard 3/25
+[STRUCTURAL] Case 5, guard 4/25
+[STRUCTURAL] Case 5, guard 5/25
+[STRUCTURAL] Case 5, guard 6/25
+[STRUCTURAL] Case 5, guard 7/25
+[STRUCTURAL] Case 5, guard 8/25
+[STRUCTURAL] Case 5, guard 9/25
+[STRUCTURAL] Case 5, guard 10/25
+[STRUCTURAL] Case 5, guard 11/25
+[STRUCTURAL] Case 5, guard 12/25
+[STRUCTURAL] Case 5, guard 13/25
+[STRUCTURAL] Case 5, guard 14/25
+[STRUCTURAL] Case 5, guard 15/25
+[STRUCTURAL] Case 5, guard 16/25
+[STRUCTURAL] Case 5, guard 17/25
+[STRUCTURAL] Case 5, guard 18/25
+[STRUCTURAL] Case 5, guard 19/25
+[STRUCTURAL] Case 5, guard 20/25
+[STRUCTURAL] Case 5, guard 21/25
+[STRUCTURAL] Case 5, guard 22/25
+[STRUCTURAL] Case 5, guard 23/25
+[STRUCTURAL] Case 5, guard 24/25
+[STRUCTURAL] Case 5, guard 25/25
+[STRUCTURAL] Case 5/5 proved
+[STRUCTURAL] SAFE: initiation and 1-step preservation; 351 SMT queries
+✔ SAFE: initial state and structural induction at k=1 are proved.
+
+[SOLVE] Solving time: 10.9009 seconds
 
 SOLVER_RESULT=SAFE
 === 08_large_stale_approval | fresh_joint_approval_on_start_decomposed ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=2, increment=1, maximum k=2
 [BMC]   Checking initial state
 [BMC]   Checking state at depth 1
 [BMC]   Checking state at depth 2
-[1;91m✘ Checked property violated at depth 2[0m
-[1mTrace[0m:
+✘ Checked property violated at depth 2
+Trace:
 
   /\ (= actor "")
   /\ (= request (mkActionRequest "" "" "" "" "" false))
@@ -2939,339 +3426,339 @@ SOLVER_RESULT=SAFE
 
    --->
 
-[1;91m  /\ (= actor "operator-a")[0m
-[1;91m  /\ (= request (mkActionRequest "operator-a" "training.start" "t1" "" "" false))[0m
-[1;91m  /\ (= training_run_0 (mkTrainingRun "t1" "party-a" "t1-c2" "running"))[0m
-[1;91m  /\ (= training_run_1 (mkTrainingRun "t2" "party-a" "t2-c1" "declared"))[0m
-[1;91m  /\ (= training_run_2 (mkTrainingRun "t3" "party-a" "t3-c1" "declared"))[0m
-[1;91m  /\ (= training_run_3 (mkTrainingRun "t4" "party-a" "t4-c1" "declared"))[0m
-[1;91m  /\ (= training_run_4 (mkTrainingRun "t5" "party-a" "t5-c1" "declared"))[0m
-[1;91m  /\ (= training_run_5 (mkTrainingRun "t6" "party-a" "t6-c1" "declared"))[0m
-[1;91m  /\ (= training_run_6 (mkTrainingRun "t7" "party-a" "t7-c1" "declared"))[0m
-[1;91m  /\ (= training_run_7 (mkTrainingRun "t8" "party-a" "t8-c1" "declared"))[0m
-[1;91m  /\ (= training_run_8 (mkTrainingRun "t9" "party-a" "t9-c1" "declared"))[0m
-[1;91m  /\ (= training_run_9 (mkTrainingRun "t10" "party-a" "t10-c1" "declared"))[0m
-[1;91m  /\ (= training_run_10 (mkTrainingRun "t11" "party-a" "t11-c1" "declared"))[0m
-[1;91m  /\ (= training_run_11 (mkTrainingRun "t12" "party-a" "t12-c1" "declared"))[0m
-[1;91m  /\ (= training_run_12 (mkTrainingRun "t13" "party-a" "t13-c1" "declared"))[0m
-[1;91m  /\ (= training_run_13 (mkTrainingRun "t14" "party-a" "t14-c1" "declared"))[0m
-[1;91m  /\ (= training_run_14 (mkTrainingRun "t15" "party-a" "t15-c1" "declared"))[0m
-[1;91m  /\ (= training_run_15 (mkTrainingRun "t16" "party-a" "t16-c1" "declared"))[0m
-[1;91m  /\ (= training_run_16 (mkTrainingRun "t17" "party-a" "t17-c1" "declared"))[0m
-[1;91m  /\ (= training_run_17 (mkTrainingRun "t18" "party-a" "t18-c1" "declared"))[0m
-[1;91m  /\ (= training_run_18 (mkTrainingRun "t19" "party-a" "t19-c1" "declared"))[0m
-[1;91m  /\ (= training_run_19 (mkTrainingRun "t20" "party-a" "t20-c1" "declared"))[0m
-[1;91m  /\ (= training_run_20 (mkTrainingRun "t21" "party-a" "t21-c1" "declared"))[0m
-[1;91m  /\ (= training_run_21 (mkTrainingRun "t22" "party-a" "t22-c1" "declared"))[0m
-[1;91m  /\ (= training_run_22 (mkTrainingRun "t23" "party-a" "t23-c1" "declared"))[0m
-[1;91m  /\ (= training_run_23 (mkTrainingRun "t24" "party-a" "t24-c1" "declared"))[0m
-[1;91m  /\ (= training_run_24 (mkTrainingRun "t25" "party-a" "t25-c1" "declared"))[0m
-[1;91m  /\ (= approval_0 (mkApproval "t1-approval-a" "t1" "approver-a" "t1-c1" true))[0m
-[1;91m  /\ (= approval_1 (mkApproval "t1-approval-b" "t1" "approver-b" "t1-c1" true))[0m
-[1;91m  /\ (= approval_2 (mkApproval "t2-approval-a" "t2" "approver-a" "t2-c1" true))[0m
-[1;91m  /\ (= approval_3 (mkApproval "t2-approval-b" "t2" "approver-b" "t2-c1" true))[0m
-[1;91m  /\ (= approval_4 (mkApproval "t3-approval-a" "t3" "approver-a" "t3-c1" true))[0m
-[1;91m  /\ (= approval_5 (mkApproval "t3-approval-b" "t3" "approver-b" "t3-c1" true))[0m
-[1;91m  /\ (= approval_6 (mkApproval "t4-approval-a" "t4" "approver-a" "t4-c1" true))[0m
-[1;91m  /\ (= approval_7 (mkApproval "t4-approval-b" "t4" "approver-b" "t4-c1" true))[0m
-[1;91m  /\ (= approval_8 (mkApproval "t5-approval-a" "t5" "approver-a" "t5-c1" true))[0m
-[1;91m  /\ (= approval_9 (mkApproval "t5-approval-b" "t5" "approver-b" "t5-c1" true))[0m
-[1;91m  /\ (= approval_10 (mkApproval "t6-approval-a" "t6" "approver-a" "t6-c1" true))[0m
-[1;91m  /\ (= approval_11 (mkApproval "t6-approval-b" "t6" "approver-b" "t6-c1" true))[0m
-[1;91m  /\ (= approval_12 (mkApproval "t7-approval-a" "t7" "approver-a" "t7-c1" true))[0m
-[1;91m  /\ (= approval_13 (mkApproval "t7-approval-b" "t7" "approver-b" "t7-c1" true))[0m
-[1;91m  /\ (= approval_14 (mkApproval "t8-approval-a" "t8" "approver-a" "t8-c1" true))[0m
-[1;91m  /\ (= approval_15 (mkApproval "t8-approval-b" "t8" "approver-b" "t8-c1" true))[0m
-[1;91m  /\ (= approval_16 (mkApproval "t9-approval-a" "t9" "approver-a" "t9-c1" true))[0m
-[1;91m  /\ (= approval_17 (mkApproval "t9-approval-b" "t9" "approver-b" "t9-c1" true))[0m
-[1;91m  /\ (= approval_18 (mkApproval "t10-approval-a" "t10" "approver-a" "t10-c1" true))[0m
-[1;91m  /\ (= approval_19 (mkApproval "t10-approval-b" "t10" "approver-b" "t10-c1" true))[0m
-[1;91m  /\ (= approval_20 (mkApproval "t11-approval-a" "t11" "approver-a" "t11-c1" true))[0m
-[1;91m  /\ (= approval_21 (mkApproval "t11-approval-b" "t11" "approver-b" "t11-c1" true))[0m
-[1;91m  /\ (= approval_22 (mkApproval "t12-approval-a" "t12" "approver-a" "t12-c1" true))[0m
-[1;91m  /\ (= approval_23 (mkApproval "t12-approval-b" "t12" "approver-b" "t12-c1" true))[0m
-[1;91m  /\ (= approval_24 (mkApproval "t13-approval-a" "t13" "approver-a" "t13-c1" true))[0m
-[1;91m  /\ (= approval_25 (mkApproval "t13-approval-b" "t13" "approver-b" "t13-c1" true))[0m
-[1;91m  /\ (= approval_26 (mkApproval "t14-approval-a" "t14" "approver-a" "t14-c1" true))[0m
-[1;91m  /\ (= approval_27 (mkApproval "t14-approval-b" "t14" "approver-b" "t14-c1" true))[0m
-[1;91m  /\ (= approval_28 (mkApproval "t15-approval-a" "t15" "approver-a" "t15-c1" true))[0m
-[1;91m  /\ (= approval_29 (mkApproval "t15-approval-b" "t15" "approver-b" "t15-c1" true))[0m
-[1;91m  /\ (= approval_30 (mkApproval "t16-approval-a" "t16" "approver-a" "t16-c1" true))[0m
-[1;91m  /\ (= approval_31 (mkApproval "t16-approval-b" "t16" "approver-b" "t16-c1" true))[0m
-[1;91m  /\ (= approval_32 (mkApproval "t17-approval-a" "t17" "approver-a" "t17-c1" true))[0m
-[1;91m  /\ (= approval_33 (mkApproval "t17-approval-b" "t17" "approver-b" "t17-c1" true))[0m
-[1;91m  /\ (= approval_34 (mkApproval "t18-approval-a" "t18" "approver-a" "t18-c1" true))[0m
-[1;91m  /\ (= approval_35 (mkApproval "t18-approval-b" "t18" "approver-b" "t18-c1" true))[0m
-[1;91m  /\ (= approval_36 (mkApproval "t19-approval-a" "t19" "approver-a" "t19-c1" true))[0m
-[1;91m  /\ (= approval_37 (mkApproval "t19-approval-b" "t19" "approver-b" "t19-c1" true))[0m
-[1;91m  /\ (= approval_38 (mkApproval "t20-approval-a" "t20" "approver-a" "t20-c1" true))[0m
-[1;91m  /\ (= approval_39 (mkApproval "t20-approval-b" "t20" "approver-b" "t20-c1" true))[0m
-[1;91m  /\ (= approval_40 (mkApproval "t21-approval-a" "t21" "approver-a" "t21-c1" true))[0m
-[1;91m  /\ (= approval_41 (mkApproval "t21-approval-b" "t21" "approver-b" "t21-c1" true))[0m
-[1;91m  /\ (= approval_42 (mkApproval "t22-approval-a" "t22" "approver-a" "t22-c1" true))[0m
-[1;91m  /\ (= approval_43 (mkApproval "t22-approval-b" "t22" "approver-b" "t22-c1" true))[0m
-[1;91m  /\ (= approval_44 (mkApproval "t23-approval-a" "t23" "approver-a" "t23-c1" true))[0m
-[1;91m  /\ (= approval_45 (mkApproval "t23-approval-b" "t23" "approver-b" "t23-c1" true))[0m
-[1;91m  /\ (= approval_46 (mkApproval "t24-approval-a" "t24" "approver-a" "t24-c1" true))[0m
-[1;91m  /\ (= approval_47 (mkApproval "t24-approval-b" "t24" "approver-b" "t24-c1" true))[0m
-[1;91m  /\ (= approval_48 (mkApproval "t25-approval-a" "t25" "approver-a" "t25-c1" true))[0m
-[1;91m  /\ (= approval_49 (mkApproval "t25-approval-b" "t25" "approver-b" "t25-c1" true))[0m
-[1;91m  /\ (= approval_50 (mkApproval "_approval_slot_0__" "" "" "" false))[0m
-[1;91m  /\ (= approval_51 (mkApproval "_approval_slot_1__" "" "" "" false))[0m
-[1;91m  /\ (= approval_52 (mkApproval "_approval_slot_2__" "" "" "" false))[0m
-[1;91m  /\ (= approval_53 (mkApproval "_approval_slot_3__" "" "" "" false))[0m
-[1;91m  /\ (= approval_54 (mkApproval "_approval_slot_4__" "" "" "" false))[0m
-[1;91m  /\ (= approval_55 (mkApproval "_approval_slot_5__" "" "" "" false))[0m
-[1;91m  /\ (= approval_56 (mkApproval "_approval_slot_6__" "" "" "" false))[0m
-[1;91m  /\ (= approval_57 (mkApproval "_approval_slot_7__" "" "" "" false))[0m
-[1;91m  /\ (= approval_58 (mkApproval "_approval_slot_8__" "" "" "" false))[0m
-[1;91m  /\ (= approval_59 (mkApproval "_approval_slot_9__" "" "" "" false))[0m
-[1;91m  /\ (= approval_60 (mkApproval "_approval_slot_10__" "" "" "" false))[0m
-[1;91m  /\ (= approval_61 (mkApproval "_approval_slot_11__" "" "" "" false))[0m
-[1;91m  /\ (= approval_62 (mkApproval "_approval_slot_12__" "" "" "" false))[0m
-[1;91m  /\ (= approval_63 (mkApproval "_approval_slot_13__" "" "" "" false))[0m
-[1;91m  /\ (= approval_64 (mkApproval "_approval_slot_14__" "" "" "" false))[0m
-[1;91m  /\ (= approval_65 (mkApproval "_approval_slot_15__" "" "" "" false))[0m
-[1;91m  /\ (= approval_66 (mkApproval "_approval_slot_16__" "" "" "" false))[0m
-[1;91m  /\ (= approval_67 (mkApproval "_approval_slot_17__" "" "" "" false))[0m
-[1;91m  /\ (= approval_68 (mkApproval "_approval_slot_18__" "" "" "" false))[0m
-[1;91m  /\ (= approval_69 (mkApproval "_approval_slot_19__" "" "" "" false))[0m
-[1;91m  /\ (= approval_70 (mkApproval "_approval_slot_20__" "" "" "" false))[0m
-[1;91m  /\ (= approval_71 (mkApproval "_approval_slot_21__" "" "" "" false))[0m
-[1;91m  /\ (= approval_72 (mkApproval "_approval_slot_22__" "" "" "" false))[0m
-[1;91m  /\ (= approval_73 (mkApproval "_approval_slot_23__" "" "" "" false))[0m
-[1;91m  /\ (= approval_74 (mkApproval "_approval_slot_24__" "" "" "" false))[0m
-[1;91m  /\ (= approval_75 (mkApproval "_approval_slot_25__" "" "" "" false))[0m
-[1;91m  /\ (= approval_76 (mkApproval "_approval_slot_26__" "" "" "" false))[0m
-[1;91m  /\ (= approval_77 (mkApproval "_approval_slot_27__" "" "" "" false))[0m
-[1;91m  /\ (= approval_78 (mkApproval "_approval_slot_28__" "" "" "" false))[0m
-[1;91m  /\ (= approval_79 (mkApproval "_approval_slot_29__" "" "" "" false))[0m
-[1;91m  /\ (= approval_80 (mkApproval "_approval_slot_30__" "" "" "" false))[0m
-[1;91m  /\ (= approval_81 (mkApproval "_approval_slot_31__" "" "" "" false))[0m
-[1;91m  /\ (= approval_82 (mkApproval "_approval_slot_32__" "" "" "" false))[0m
-[1;91m  /\ (= approval_83 (mkApproval "_approval_slot_33__" "" "" "" false))[0m
-[1;91m  /\ (= approval_84 (mkApproval "_approval_slot_34__" "" "" "" false))[0m
-[1;91m  /\ (= approval_85 (mkApproval "_approval_slot_35__" "" "" "" false))[0m
-[1;91m  /\ (= approval_86 (mkApproval "_approval_slot_36__" "" "" "" false))[0m
-[1;91m  /\ (= approval_87 (mkApproval "_approval_slot_37__" "" "" "" false))[0m
-[1;91m  /\ (= approval_88 (mkApproval "_approval_slot_38__" "" "" "" false))[0m
-[1;91m  /\ (= approval_89 (mkApproval "_approval_slot_39__" "" "" "" false))[0m
-[1;91m  /\ (= approval_90 (mkApproval "_approval_slot_40__" "" "" "" false))[0m
-[1;91m  /\ (= approval_91 (mkApproval "_approval_slot_41__" "" "" "" false))[0m
-[1;91m  /\ (= approval_92 (mkApproval "_approval_slot_42__" "" "" "" false))[0m
-[1;91m  /\ (= approval_93 (mkApproval "_approval_slot_43__" "" "" "" false))[0m
-[1;91m  /\ (= approval_94 (mkApproval "_approval_slot_44__" "" "" "" false))[0m
-[1;91m  /\ (= approval_95 (mkApproval "_approval_slot_45__" "" "" "" false))[0m
-[1;91m  /\ (= approval_96 (mkApproval "_approval_slot_46__" "" "" "" false))[0m
-[1;91m  /\ (= approval_97 (mkApproval "_approval_slot_47__" "" "" "" false))[0m
-[1;91m  /\ (= approval_98 (mkApproval "_approval_slot_48__" "" "" "" false))[0m
-[1;91m  /\ (= approval_99 (mkApproval "_approval_slot_49__" "" "" "" false))[0m
-[1;91m  /\ (= approval_100 (mkApproval "_approval_slot_50__" "" "" "" false))[0m
-[1;91m  /\ (= approval_101 (mkApproval "_approval_slot_51__" "" "" "" false))[0m
-[1;91m  /\ (= approval_102 (mkApproval "_approval_slot_52__" "" "" "" false))[0m
-[1;91m  /\ (= approval_103 (mkApproval "_approval_slot_53__" "" "" "" false))[0m
-[1;91m  /\ (= approval_104 (mkApproval "_approval_slot_54__" "" "" "" false))[0m
-[1;91m  /\ (= approval_105 (mkApproval "_approval_slot_55__" "" "" "" false))[0m
-[1;91m  /\ (= approval_106 (mkApproval "_approval_slot_56__" "" "" "" false))[0m
-[1;91m  /\ (= approval_107 (mkApproval "_approval_slot_57__" "" "" "" false))[0m
-[1;91m  /\ (= approval_108 (mkApproval "_approval_slot_58__" "" "" "" false))[0m
-[1;91m  /\ (= approval_109 (mkApproval "_approval_slot_59__" "" "" "" false))[0m
-[1;91m  /\ (= approval_110 (mkApproval "_approval_slot_60__" "" "" "" false))[0m
-[1;91m  /\ (= approval_111 (mkApproval "_approval_slot_61__" "" "" "" false))[0m
-[1;91m  /\ (= approval_112 (mkApproval "_approval_slot_62__" "" "" "" false))[0m
-[1;91m  /\ (= approval_113 (mkApproval "_approval_slot_63__" "" "" "" false))[0m
-[1;91m  /\ (= approval_114 (mkApproval "_approval_slot_64__" "" "" "" false))[0m
-[1;91m  /\ (= approval_115 (mkApproval "_approval_slot_65__" "" "" "" false))[0m
-[1;91m  /\ (= approval_116 (mkApproval "_approval_slot_66__" "" "" "" false))[0m
-[1;91m  /\ (= approval_117 (mkApproval "_approval_slot_67__" "" "" "" false))[0m
-[1;91m  /\ (= approval_118 (mkApproval "_approval_slot_68__" "" "" "" false))[0m
-[1;91m  /\ (= approval_119 (mkApproval "_approval_slot_69__" "" "" "" false))[0m
-[1;91m  /\ (= approval_120 (mkApproval "_approval_slot_70__" "" "" "" false))[0m
-[1;91m  /\ (= approval_121 (mkApproval "_approval_slot_71__" "" "" "" false))[0m
-[1;91m  /\ (= approval_122 (mkApproval "_approval_slot_72__" "" "" "" false))[0m
-[1;91m  /\ (= approval_123 (mkApproval "_approval_slot_73__" "" "" "" false))[0m
-[1;91m  /\ (= approval_124 (mkApproval "_approval_slot_74__" "" "" "" false))[0m
-[1;91m  /\ (= approval_125 (mkApproval "_approval_slot_75__" "" "" "" false))[0m
-[1;91m  /\ (= approval_126 (mkApproval "_approval_slot_76__" "" "" "" false))[0m
-[1;91m  /\ (= approval_127 (mkApproval "_approval_slot_77__" "" "" "" false))[0m
-[1;91m  /\ (= approval_128 (mkApproval "_approval_slot_78__" "" "" "" false))[0m
-[1;91m  /\ (= approval_129 (mkApproval "_approval_slot_79__" "" "" "" false))[0m
-[1;91m  /\ (= approval_130 (mkApproval "_approval_slot_80__" "" "" "" false))[0m
-[1;91m  /\ (= approval_131 (mkApproval "_approval_slot_81__" "" "" "" false))[0m
-[1;91m  /\ (= approval_132 (mkApproval "_approval_slot_82__" "" "" "" false))[0m
-[1;91m  /\ (= approval_133 (mkApproval "_approval_slot_83__" "" "" "" false))[0m
-[1;91m  /\ (= approval_134 (mkApproval "_approval_slot_84__" "" "" "" false))[0m
-[1;91m  /\ (= approval_135 (mkApproval "_approval_slot_85__" "" "" "" false))[0m
-[1;91m  /\ (= approval_136 (mkApproval "_approval_slot_86__" "" "" "" false))[0m
-[1;91m  /\ (= approval_137 (mkApproval "_approval_slot_87__" "" "" "" false))[0m
-[1;91m  /\ (= approval_138 (mkApproval "_approval_slot_88__" "" "" "" false))[0m
-[1;91m  /\ (= approval_139 (mkApproval "_approval_slot_89__" "" "" "" false))[0m
-[1;91m  /\ (= approval_140 (mkApproval "_approval_slot_90__" "" "" "" false))[0m
-[1;91m  /\ (= approval_141 (mkApproval "_approval_slot_91__" "" "" "" false))[0m
-[1;91m  /\ (= approval_142 (mkApproval "_approval_slot_92__" "" "" "" false))[0m
-[1;91m  /\ (= approval_143 (mkApproval "_approval_slot_93__" "" "" "" false))[0m
-[1;91m  /\ (= approval_144 (mkApproval "_approval_slot_94__" "" "" "" false))[0m
-[1;91m  /\ (= approval_145 (mkApproval "_approval_slot_95__" "" "" "" false))[0m
-[1;91m  /\ (= approval_146 (mkApproval "_approval_slot_96__" "" "" "" false))[0m
-[1;91m  /\ (= approval_147 (mkApproval "_approval_slot_97__" "" "" "" false))[0m
-[1;91m  /\ (= approval_148 (mkApproval "_approval_slot_98__" "" "" "" false))[0m
-[1;91m  /\ (= approval_149 (mkApproval "_approval_slot_99__" "" "" "" false))[0m
-[1;91m  /\ (= approval_live_0 true)[0m
-[1;91m  /\ (= approval_live_1 true)[0m
-[1;91m  /\ (= approval_live_2 true)[0m
-[1;91m  /\ (= approval_live_3 true)[0m
-[1;91m  /\ (= approval_live_4 true)[0m
-[1;91m  /\ (= approval_live_5 true)[0m
-[1;91m  /\ (= approval_live_6 true)[0m
-[1;91m  /\ (= approval_live_7 true)[0m
-[1;91m  /\ (= approval_live_8 true)[0m
-[1;91m  /\ (= approval_live_9 true)[0m
-[1;91m  /\ (= approval_live_10 true)[0m
-[1;91m  /\ (= approval_live_11 true)[0m
-[1;91m  /\ (= approval_live_12 true)[0m
-[1;91m  /\ (= approval_live_13 true)[0m
-[1;91m  /\ (= approval_live_14 true)[0m
-[1;91m  /\ (= approval_live_15 true)[0m
-[1;91m  /\ (= approval_live_16 true)[0m
-[1;91m  /\ (= approval_live_17 true)[0m
-[1;91m  /\ (= approval_live_18 true)[0m
-[1;91m  /\ (= approval_live_19 true)[0m
-[1;91m  /\ (= approval_live_20 true)[0m
-[1;91m  /\ (= approval_live_21 true)[0m
-[1;91m  /\ (= approval_live_22 true)[0m
-[1;91m  /\ (= approval_live_23 true)[0m
-[1;91m  /\ (= approval_live_24 true)[0m
-[1;91m  /\ (= approval_live_25 true)[0m
-[1;91m  /\ (= approval_live_26 true)[0m
-[1;91m  /\ (= approval_live_27 true)[0m
-[1;91m  /\ (= approval_live_28 true)[0m
-[1;91m  /\ (= approval_live_29 true)[0m
-[1;91m  /\ (= approval_live_30 true)[0m
-[1;91m  /\ (= approval_live_31 true)[0m
-[1;91m  /\ (= approval_live_32 true)[0m
-[1;91m  /\ (= approval_live_33 true)[0m
-[1;91m  /\ (= approval_live_34 true)[0m
-[1;91m  /\ (= approval_live_35 true)[0m
-[1;91m  /\ (= approval_live_36 true)[0m
-[1;91m  /\ (= approval_live_37 true)[0m
-[1;91m  /\ (= approval_live_38 true)[0m
-[1;91m  /\ (= approval_live_39 true)[0m
-[1;91m  /\ (= approval_live_40 true)[0m
-[1;91m  /\ (= approval_live_41 true)[0m
-[1;91m  /\ (= approval_live_42 true)[0m
-[1;91m  /\ (= approval_live_43 true)[0m
-[1;91m  /\ (= approval_live_44 true)[0m
-[1;91m  /\ (= approval_live_45 true)[0m
-[1;91m  /\ (= approval_live_46 true)[0m
-[1;91m  /\ (= approval_live_47 true)[0m
-[1;91m  /\ (= approval_live_48 true)[0m
-[1;91m  /\ (= approval_live_49 true)[0m
-[1;91m  /\ (= approval_live_50 false)[0m
-[1;91m  /\ (= approval_live_51 false)[0m
-[1;91m  /\ (= approval_live_52 false)[0m
-[1;91m  /\ (= approval_live_53 false)[0m
-[1;91m  /\ (= approval_live_54 false)[0m
-[1;91m  /\ (= approval_live_55 false)[0m
-[1;91m  /\ (= approval_live_56 false)[0m
-[1;91m  /\ (= approval_live_57 false)[0m
-[1;91m  /\ (= approval_live_58 false)[0m
-[1;91m  /\ (= approval_live_59 false)[0m
-[1;91m  /\ (= approval_live_60 false)[0m
-[1;91m  /\ (= approval_live_61 false)[0m
-[1;91m  /\ (= approval_live_62 false)[0m
-[1;91m  /\ (= approval_live_63 false)[0m
-[1;91m  /\ (= approval_live_64 false)[0m
-[1;91m  /\ (= approval_live_65 false)[0m
-[1;91m  /\ (= approval_live_66 false)[0m
-[1;91m  /\ (= approval_live_67 false)[0m
-[1;91m  /\ (= approval_live_68 false)[0m
-[1;91m  /\ (= approval_live_69 false)[0m
-[1;91m  /\ (= approval_live_70 false)[0m
-[1;91m  /\ (= approval_live_71 false)[0m
-[1;91m  /\ (= approval_live_72 false)[0m
-[1;91m  /\ (= approval_live_73 false)[0m
-[1;91m  /\ (= approval_live_74 false)[0m
-[1;91m  /\ (= approval_live_75 false)[0m
-[1;91m  /\ (= approval_live_76 false)[0m
-[1;91m  /\ (= approval_live_77 false)[0m
-[1;91m  /\ (= approval_live_78 false)[0m
-[1;91m  /\ (= approval_live_79 false)[0m
-[1;91m  /\ (= approval_live_80 false)[0m
-[1;91m  /\ (= approval_live_81 false)[0m
-[1;91m  /\ (= approval_live_82 false)[0m
-[1;91m  /\ (= approval_live_83 false)[0m
-[1;91m  /\ (= approval_live_84 false)[0m
-[1;91m  /\ (= approval_live_85 false)[0m
-[1;91m  /\ (= approval_live_86 false)[0m
-[1;91m  /\ (= approval_live_87 false)[0m
-[1;91m  /\ (= approval_live_88 false)[0m
-[1;91m  /\ (= approval_live_89 false)[0m
-[1;91m  /\ (= approval_live_90 false)[0m
-[1;91m  /\ (= approval_live_91 false)[0m
-[1;91m  /\ (= approval_live_92 false)[0m
-[1;91m  /\ (= approval_live_93 false)[0m
-[1;91m  /\ (= approval_live_94 false)[0m
-[1;91m  /\ (= approval_live_95 false)[0m
-[1;91m  /\ (= approval_live_96 false)[0m
-[1;91m  /\ (= approval_live_97 false)[0m
-[1;91m  /\ (= approval_live_98 false)[0m
-[1;91m  /\ (= approval_live_99 false)[0m
-[1;91m  /\ (= approval_live_100 false)[0m
-[1;91m  /\ (= approval_live_101 false)[0m
-[1;91m  /\ (= approval_live_102 false)[0m
-[1;91m  /\ (= approval_live_103 false)[0m
-[1;91m  /\ (= approval_live_104 false)[0m
-[1;91m  /\ (= approval_live_105 false)[0m
-[1;91m  /\ (= approval_live_106 false)[0m
-[1;91m  /\ (= approval_live_107 false)[0m
-[1;91m  /\ (= approval_live_108 false)[0m
-[1;91m  /\ (= approval_live_109 false)[0m
-[1;91m  /\ (= approval_live_110 false)[0m
-[1;91m  /\ (= approval_live_111 false)[0m
-[1;91m  /\ (= approval_live_112 false)[0m
-[1;91m  /\ (= approval_live_113 false)[0m
-[1;91m  /\ (= approval_live_114 false)[0m
-[1;91m  /\ (= approval_live_115 false)[0m
-[1;91m  /\ (= approval_live_116 false)[0m
-[1;91m  /\ (= approval_live_117 false)[0m
-[1;91m  /\ (= approval_live_118 false)[0m
-[1;91m  /\ (= approval_live_119 false)[0m
-[1;91m  /\ (= approval_live_120 false)[0m
-[1;91m  /\ (= approval_live_121 false)[0m
-[1;91m  /\ (= approval_live_122 false)[0m
-[1;91m  /\ (= approval_live_123 false)[0m
-[1;91m  /\ (= approval_live_124 false)[0m
-[1;91m  /\ (= approval_live_125 false)[0m
-[1;91m  /\ (= approval_live_126 false)[0m
-[1;91m  /\ (= approval_live_127 false)[0m
-[1;91m  /\ (= approval_live_128 false)[0m
-[1;91m  /\ (= approval_live_129 false)[0m
-[1;91m  /\ (= approval_live_130 false)[0m
-[1;91m  /\ (= approval_live_131 false)[0m
-[1;91m  /\ (= approval_live_132 false)[0m
-[1;91m  /\ (= approval_live_133 false)[0m
-[1;91m  /\ (= approval_live_134 false)[0m
-[1;91m  /\ (= approval_live_135 false)[0m
-[1;91m  /\ (= approval_live_136 false)[0m
-[1;91m  /\ (= approval_live_137 false)[0m
-[1;91m  /\ (= approval_live_138 false)[0m
-[1;91m  /\ (= approval_live_139 false)[0m
-[1;91m  /\ (= approval_live_140 false)[0m
-[1;91m  /\ (= approval_live_141 false)[0m
-[1;91m  /\ (= approval_live_142 false)[0m
-[1;91m  /\ (= approval_live_143 false)[0m
-[1;91m  /\ (= approval_live_144 false)[0m
-[1;91m  /\ (= approval_live_145 false)[0m
-[1;91m  /\ (= approval_live_146 false)[0m
-[1;91m  /\ (= approval_live_147 false)[0m
-[1;91m  /\ (= approval_live_148 false)[0m
-[1;91m  /\ (= approval_live_149 false)[0m
+  /\ (= actor "operator-a")
+  /\ (= request (mkActionRequest "operator-a" "training.start" "t1" "" "" false))
+  /\ (= training_run_0 (mkTrainingRun "t1" "party-a" "t1-c2" "running"))
+  /\ (= training_run_1 (mkTrainingRun "t2" "party-a" "t2-c1" "declared"))
+  /\ (= training_run_2 (mkTrainingRun "t3" "party-a" "t3-c1" "declared"))
+  /\ (= training_run_3 (mkTrainingRun "t4" "party-a" "t4-c1" "declared"))
+  /\ (= training_run_4 (mkTrainingRun "t5" "party-a" "t5-c1" "declared"))
+  /\ (= training_run_5 (mkTrainingRun "t6" "party-a" "t6-c1" "declared"))
+  /\ (= training_run_6 (mkTrainingRun "t7" "party-a" "t7-c1" "declared"))
+  /\ (= training_run_7 (mkTrainingRun "t8" "party-a" "t8-c1" "declared"))
+  /\ (= training_run_8 (mkTrainingRun "t9" "party-a" "t9-c1" "declared"))
+  /\ (= training_run_9 (mkTrainingRun "t10" "party-a" "t10-c1" "declared"))
+  /\ (= training_run_10 (mkTrainingRun "t11" "party-a" "t11-c1" "declared"))
+  /\ (= training_run_11 (mkTrainingRun "t12" "party-a" "t12-c1" "declared"))
+  /\ (= training_run_12 (mkTrainingRun "t13" "party-a" "t13-c1" "declared"))
+  /\ (= training_run_13 (mkTrainingRun "t14" "party-a" "t14-c1" "declared"))
+  /\ (= training_run_14 (mkTrainingRun "t15" "party-a" "t15-c1" "declared"))
+  /\ (= training_run_15 (mkTrainingRun "t16" "party-a" "t16-c1" "declared"))
+  /\ (= training_run_16 (mkTrainingRun "t17" "party-a" "t17-c1" "declared"))
+  /\ (= training_run_17 (mkTrainingRun "t18" "party-a" "t18-c1" "declared"))
+  /\ (= training_run_18 (mkTrainingRun "t19" "party-a" "t19-c1" "declared"))
+  /\ (= training_run_19 (mkTrainingRun "t20" "party-a" "t20-c1" "declared"))
+  /\ (= training_run_20 (mkTrainingRun "t21" "party-a" "t21-c1" "declared"))
+  /\ (= training_run_21 (mkTrainingRun "t22" "party-a" "t22-c1" "declared"))
+  /\ (= training_run_22 (mkTrainingRun "t23" "party-a" "t23-c1" "declared"))
+  /\ (= training_run_23 (mkTrainingRun "t24" "party-a" "t24-c1" "declared"))
+  /\ (= training_run_24 (mkTrainingRun "t25" "party-a" "t25-c1" "declared"))
+  /\ (= approval_0 (mkApproval "t1-approval-a" "t1" "approver-a" "t1-c1" true))
+  /\ (= approval_1 (mkApproval "t1-approval-b" "t1" "approver-b" "t1-c1" true))
+  /\ (= approval_2 (mkApproval "t2-approval-a" "t2" "approver-a" "t2-c1" true))
+  /\ (= approval_3 (mkApproval "t2-approval-b" "t2" "approver-b" "t2-c1" true))
+  /\ (= approval_4 (mkApproval "t3-approval-a" "t3" "approver-a" "t3-c1" true))
+  /\ (= approval_5 (mkApproval "t3-approval-b" "t3" "approver-b" "t3-c1" true))
+  /\ (= approval_6 (mkApproval "t4-approval-a" "t4" "approver-a" "t4-c1" true))
+  /\ (= approval_7 (mkApproval "t4-approval-b" "t4" "approver-b" "t4-c1" true))
+  /\ (= approval_8 (mkApproval "t5-approval-a" "t5" "approver-a" "t5-c1" true))
+  /\ (= approval_9 (mkApproval "t5-approval-b" "t5" "approver-b" "t5-c1" true))
+  /\ (= approval_10 (mkApproval "t6-approval-a" "t6" "approver-a" "t6-c1" true))
+  /\ (= approval_11 (mkApproval "t6-approval-b" "t6" "approver-b" "t6-c1" true))
+  /\ (= approval_12 (mkApproval "t7-approval-a" "t7" "approver-a" "t7-c1" true))
+  /\ (= approval_13 (mkApproval "t7-approval-b" "t7" "approver-b" "t7-c1" true))
+  /\ (= approval_14 (mkApproval "t8-approval-a" "t8" "approver-a" "t8-c1" true))
+  /\ (= approval_15 (mkApproval "t8-approval-b" "t8" "approver-b" "t8-c1" true))
+  /\ (= approval_16 (mkApproval "t9-approval-a" "t9" "approver-a" "t9-c1" true))
+  /\ (= approval_17 (mkApproval "t9-approval-b" "t9" "approver-b" "t9-c1" true))
+  /\ (= approval_18 (mkApproval "t10-approval-a" "t10" "approver-a" "t10-c1" true))
+  /\ (= approval_19 (mkApproval "t10-approval-b" "t10" "approver-b" "t10-c1" true))
+  /\ (= approval_20 (mkApproval "t11-approval-a" "t11" "approver-a" "t11-c1" true))
+  /\ (= approval_21 (mkApproval "t11-approval-b" "t11" "approver-b" "t11-c1" true))
+  /\ (= approval_22 (mkApproval "t12-approval-a" "t12" "approver-a" "t12-c1" true))
+  /\ (= approval_23 (mkApproval "t12-approval-b" "t12" "approver-b" "t12-c1" true))
+  /\ (= approval_24 (mkApproval "t13-approval-a" "t13" "approver-a" "t13-c1" true))
+  /\ (= approval_25 (mkApproval "t13-approval-b" "t13" "approver-b" "t13-c1" true))
+  /\ (= approval_26 (mkApproval "t14-approval-a" "t14" "approver-a" "t14-c1" true))
+  /\ (= approval_27 (mkApproval "t14-approval-b" "t14" "approver-b" "t14-c1" true))
+  /\ (= approval_28 (mkApproval "t15-approval-a" "t15" "approver-a" "t15-c1" true))
+  /\ (= approval_29 (mkApproval "t15-approval-b" "t15" "approver-b" "t15-c1" true))
+  /\ (= approval_30 (mkApproval "t16-approval-a" "t16" "approver-a" "t16-c1" true))
+  /\ (= approval_31 (mkApproval "t16-approval-b" "t16" "approver-b" "t16-c1" true))
+  /\ (= approval_32 (mkApproval "t17-approval-a" "t17" "approver-a" "t17-c1" true))
+  /\ (= approval_33 (mkApproval "t17-approval-b" "t17" "approver-b" "t17-c1" true))
+  /\ (= approval_34 (mkApproval "t18-approval-a" "t18" "approver-a" "t18-c1" true))
+  /\ (= approval_35 (mkApproval "t18-approval-b" "t18" "approver-b" "t18-c1" true))
+  /\ (= approval_36 (mkApproval "t19-approval-a" "t19" "approver-a" "t19-c1" true))
+  /\ (= approval_37 (mkApproval "t19-approval-b" "t19" "approver-b" "t19-c1" true))
+  /\ (= approval_38 (mkApproval "t20-approval-a" "t20" "approver-a" "t20-c1" true))
+  /\ (= approval_39 (mkApproval "t20-approval-b" "t20" "approver-b" "t20-c1" true))
+  /\ (= approval_40 (mkApproval "t21-approval-a" "t21" "approver-a" "t21-c1" true))
+  /\ (= approval_41 (mkApproval "t21-approval-b" "t21" "approver-b" "t21-c1" true))
+  /\ (= approval_42 (mkApproval "t22-approval-a" "t22" "approver-a" "t22-c1" true))
+  /\ (= approval_43 (mkApproval "t22-approval-b" "t22" "approver-b" "t22-c1" true))
+  /\ (= approval_44 (mkApproval "t23-approval-a" "t23" "approver-a" "t23-c1" true))
+  /\ (= approval_45 (mkApproval "t23-approval-b" "t23" "approver-b" "t23-c1" true))
+  /\ (= approval_46 (mkApproval "t24-approval-a" "t24" "approver-a" "t24-c1" true))
+  /\ (= approval_47 (mkApproval "t24-approval-b" "t24" "approver-b" "t24-c1" true))
+  /\ (= approval_48 (mkApproval "t25-approval-a" "t25" "approver-a" "t25-c1" true))
+  /\ (= approval_49 (mkApproval "t25-approval-b" "t25" "approver-b" "t25-c1" true))
+  /\ (= approval_50 (mkApproval "_approval_slot_0__" "" "" "" false))
+  /\ (= approval_51 (mkApproval "_approval_slot_1__" "" "" "" false))
+  /\ (= approval_52 (mkApproval "_approval_slot_2__" "" "" "" false))
+  /\ (= approval_53 (mkApproval "_approval_slot_3__" "" "" "" false))
+  /\ (= approval_54 (mkApproval "_approval_slot_4__" "" "" "" false))
+  /\ (= approval_55 (mkApproval "_approval_slot_5__" "" "" "" false))
+  /\ (= approval_56 (mkApproval "_approval_slot_6__" "" "" "" false))
+  /\ (= approval_57 (mkApproval "_approval_slot_7__" "" "" "" false))
+  /\ (= approval_58 (mkApproval "_approval_slot_8__" "" "" "" false))
+  /\ (= approval_59 (mkApproval "_approval_slot_9__" "" "" "" false))
+  /\ (= approval_60 (mkApproval "_approval_slot_10__" "" "" "" false))
+  /\ (= approval_61 (mkApproval "_approval_slot_11__" "" "" "" false))
+  /\ (= approval_62 (mkApproval "_approval_slot_12__" "" "" "" false))
+  /\ (= approval_63 (mkApproval "_approval_slot_13__" "" "" "" false))
+  /\ (= approval_64 (mkApproval "_approval_slot_14__" "" "" "" false))
+  /\ (= approval_65 (mkApproval "_approval_slot_15__" "" "" "" false))
+  /\ (= approval_66 (mkApproval "_approval_slot_16__" "" "" "" false))
+  /\ (= approval_67 (mkApproval "_approval_slot_17__" "" "" "" false))
+  /\ (= approval_68 (mkApproval "_approval_slot_18__" "" "" "" false))
+  /\ (= approval_69 (mkApproval "_approval_slot_19__" "" "" "" false))
+  /\ (= approval_70 (mkApproval "_approval_slot_20__" "" "" "" false))
+  /\ (= approval_71 (mkApproval "_approval_slot_21__" "" "" "" false))
+  /\ (= approval_72 (mkApproval "_approval_slot_22__" "" "" "" false))
+  /\ (= approval_73 (mkApproval "_approval_slot_23__" "" "" "" false))
+  /\ (= approval_74 (mkApproval "_approval_slot_24__" "" "" "" false))
+  /\ (= approval_75 (mkApproval "_approval_slot_25__" "" "" "" false))
+  /\ (= approval_76 (mkApproval "_approval_slot_26__" "" "" "" false))
+  /\ (= approval_77 (mkApproval "_approval_slot_27__" "" "" "" false))
+  /\ (= approval_78 (mkApproval "_approval_slot_28__" "" "" "" false))
+  /\ (= approval_79 (mkApproval "_approval_slot_29__" "" "" "" false))
+  /\ (= approval_80 (mkApproval "_approval_slot_30__" "" "" "" false))
+  /\ (= approval_81 (mkApproval "_approval_slot_31__" "" "" "" false))
+  /\ (= approval_82 (mkApproval "_approval_slot_32__" "" "" "" false))
+  /\ (= approval_83 (mkApproval "_approval_slot_33__" "" "" "" false))
+  /\ (= approval_84 (mkApproval "_approval_slot_34__" "" "" "" false))
+  /\ (= approval_85 (mkApproval "_approval_slot_35__" "" "" "" false))
+  /\ (= approval_86 (mkApproval "_approval_slot_36__" "" "" "" false))
+  /\ (= approval_87 (mkApproval "_approval_slot_37__" "" "" "" false))
+  /\ (= approval_88 (mkApproval "_approval_slot_38__" "" "" "" false))
+  /\ (= approval_89 (mkApproval "_approval_slot_39__" "" "" "" false))
+  /\ (= approval_90 (mkApproval "_approval_slot_40__" "" "" "" false))
+  /\ (= approval_91 (mkApproval "_approval_slot_41__" "" "" "" false))
+  /\ (= approval_92 (mkApproval "_approval_slot_42__" "" "" "" false))
+  /\ (= approval_93 (mkApproval "_approval_slot_43__" "" "" "" false))
+  /\ (= approval_94 (mkApproval "_approval_slot_44__" "" "" "" false))
+  /\ (= approval_95 (mkApproval "_approval_slot_45__" "" "" "" false))
+  /\ (= approval_96 (mkApproval "_approval_slot_46__" "" "" "" false))
+  /\ (= approval_97 (mkApproval "_approval_slot_47__" "" "" "" false))
+  /\ (= approval_98 (mkApproval "_approval_slot_48__" "" "" "" false))
+  /\ (= approval_99 (mkApproval "_approval_slot_49__" "" "" "" false))
+  /\ (= approval_100 (mkApproval "_approval_slot_50__" "" "" "" false))
+  /\ (= approval_101 (mkApproval "_approval_slot_51__" "" "" "" false))
+  /\ (= approval_102 (mkApproval "_approval_slot_52__" "" "" "" false))
+  /\ (= approval_103 (mkApproval "_approval_slot_53__" "" "" "" false))
+  /\ (= approval_104 (mkApproval "_approval_slot_54__" "" "" "" false))
+  /\ (= approval_105 (mkApproval "_approval_slot_55__" "" "" "" false))
+  /\ (= approval_106 (mkApproval "_approval_slot_56__" "" "" "" false))
+  /\ (= approval_107 (mkApproval "_approval_slot_57__" "" "" "" false))
+  /\ (= approval_108 (mkApproval "_approval_slot_58__" "" "" "" false))
+  /\ (= approval_109 (mkApproval "_approval_slot_59__" "" "" "" false))
+  /\ (= approval_110 (mkApproval "_approval_slot_60__" "" "" "" false))
+  /\ (= approval_111 (mkApproval "_approval_slot_61__" "" "" "" false))
+  /\ (= approval_112 (mkApproval "_approval_slot_62__" "" "" "" false))
+  /\ (= approval_113 (mkApproval "_approval_slot_63__" "" "" "" false))
+  /\ (= approval_114 (mkApproval "_approval_slot_64__" "" "" "" false))
+  /\ (= approval_115 (mkApproval "_approval_slot_65__" "" "" "" false))
+  /\ (= approval_116 (mkApproval "_approval_slot_66__" "" "" "" false))
+  /\ (= approval_117 (mkApproval "_approval_slot_67__" "" "" "" false))
+  /\ (= approval_118 (mkApproval "_approval_slot_68__" "" "" "" false))
+  /\ (= approval_119 (mkApproval "_approval_slot_69__" "" "" "" false))
+  /\ (= approval_120 (mkApproval "_approval_slot_70__" "" "" "" false))
+  /\ (= approval_121 (mkApproval "_approval_slot_71__" "" "" "" false))
+  /\ (= approval_122 (mkApproval "_approval_slot_72__" "" "" "" false))
+  /\ (= approval_123 (mkApproval "_approval_slot_73__" "" "" "" false))
+  /\ (= approval_124 (mkApproval "_approval_slot_74__" "" "" "" false))
+  /\ (= approval_125 (mkApproval "_approval_slot_75__" "" "" "" false))
+  /\ (= approval_126 (mkApproval "_approval_slot_76__" "" "" "" false))
+  /\ (= approval_127 (mkApproval "_approval_slot_77__" "" "" "" false))
+  /\ (= approval_128 (mkApproval "_approval_slot_78__" "" "" "" false))
+  /\ (= approval_129 (mkApproval "_approval_slot_79__" "" "" "" false))
+  /\ (= approval_130 (mkApproval "_approval_slot_80__" "" "" "" false))
+  /\ (= approval_131 (mkApproval "_approval_slot_81__" "" "" "" false))
+  /\ (= approval_132 (mkApproval "_approval_slot_82__" "" "" "" false))
+  /\ (= approval_133 (mkApproval "_approval_slot_83__" "" "" "" false))
+  /\ (= approval_134 (mkApproval "_approval_slot_84__" "" "" "" false))
+  /\ (= approval_135 (mkApproval "_approval_slot_85__" "" "" "" false))
+  /\ (= approval_136 (mkApproval "_approval_slot_86__" "" "" "" false))
+  /\ (= approval_137 (mkApproval "_approval_slot_87__" "" "" "" false))
+  /\ (= approval_138 (mkApproval "_approval_slot_88__" "" "" "" false))
+  /\ (= approval_139 (mkApproval "_approval_slot_89__" "" "" "" false))
+  /\ (= approval_140 (mkApproval "_approval_slot_90__" "" "" "" false))
+  /\ (= approval_141 (mkApproval "_approval_slot_91__" "" "" "" false))
+  /\ (= approval_142 (mkApproval "_approval_slot_92__" "" "" "" false))
+  /\ (= approval_143 (mkApproval "_approval_slot_93__" "" "" "" false))
+  /\ (= approval_144 (mkApproval "_approval_slot_94__" "" "" "" false))
+  /\ (= approval_145 (mkApproval "_approval_slot_95__" "" "" "" false))
+  /\ (= approval_146 (mkApproval "_approval_slot_96__" "" "" "" false))
+  /\ (= approval_147 (mkApproval "_approval_slot_97__" "" "" "" false))
+  /\ (= approval_148 (mkApproval "_approval_slot_98__" "" "" "" false))
+  /\ (= approval_149 (mkApproval "_approval_slot_99__" "" "" "" false))
+  /\ (= approval_live_0 true)
+  /\ (= approval_live_1 true)
+  /\ (= approval_live_2 true)
+  /\ (= approval_live_3 true)
+  /\ (= approval_live_4 true)
+  /\ (= approval_live_5 true)
+  /\ (= approval_live_6 true)
+  /\ (= approval_live_7 true)
+  /\ (= approval_live_8 true)
+  /\ (= approval_live_9 true)
+  /\ (= approval_live_10 true)
+  /\ (= approval_live_11 true)
+  /\ (= approval_live_12 true)
+  /\ (= approval_live_13 true)
+  /\ (= approval_live_14 true)
+  /\ (= approval_live_15 true)
+  /\ (= approval_live_16 true)
+  /\ (= approval_live_17 true)
+  /\ (= approval_live_18 true)
+  /\ (= approval_live_19 true)
+  /\ (= approval_live_20 true)
+  /\ (= approval_live_21 true)
+  /\ (= approval_live_22 true)
+  /\ (= approval_live_23 true)
+  /\ (= approval_live_24 true)
+  /\ (= approval_live_25 true)
+  /\ (= approval_live_26 true)
+  /\ (= approval_live_27 true)
+  /\ (= approval_live_28 true)
+  /\ (= approval_live_29 true)
+  /\ (= approval_live_30 true)
+  /\ (= approval_live_31 true)
+  /\ (= approval_live_32 true)
+  /\ (= approval_live_33 true)
+  /\ (= approval_live_34 true)
+  /\ (= approval_live_35 true)
+  /\ (= approval_live_36 true)
+  /\ (= approval_live_37 true)
+  /\ (= approval_live_38 true)
+  /\ (= approval_live_39 true)
+  /\ (= approval_live_40 true)
+  /\ (= approval_live_41 true)
+  /\ (= approval_live_42 true)
+  /\ (= approval_live_43 true)
+  /\ (= approval_live_44 true)
+  /\ (= approval_live_45 true)
+  /\ (= approval_live_46 true)
+  /\ (= approval_live_47 true)
+  /\ (= approval_live_48 true)
+  /\ (= approval_live_49 true)
+  /\ (= approval_live_50 false)
+  /\ (= approval_live_51 false)
+  /\ (= approval_live_52 false)
+  /\ (= approval_live_53 false)
+  /\ (= approval_live_54 false)
+  /\ (= approval_live_55 false)
+  /\ (= approval_live_56 false)
+  /\ (= approval_live_57 false)
+  /\ (= approval_live_58 false)
+  /\ (= approval_live_59 false)
+  /\ (= approval_live_60 false)
+  /\ (= approval_live_61 false)
+  /\ (= approval_live_62 false)
+  /\ (= approval_live_63 false)
+  /\ (= approval_live_64 false)
+  /\ (= approval_live_65 false)
+  /\ (= approval_live_66 false)
+  /\ (= approval_live_67 false)
+  /\ (= approval_live_68 false)
+  /\ (= approval_live_69 false)
+  /\ (= approval_live_70 false)
+  /\ (= approval_live_71 false)
+  /\ (= approval_live_72 false)
+  /\ (= approval_live_73 false)
+  /\ (= approval_live_74 false)
+  /\ (= approval_live_75 false)
+  /\ (= approval_live_76 false)
+  /\ (= approval_live_77 false)
+  /\ (= approval_live_78 false)
+  /\ (= approval_live_79 false)
+  /\ (= approval_live_80 false)
+  /\ (= approval_live_81 false)
+  /\ (= approval_live_82 false)
+  /\ (= approval_live_83 false)
+  /\ (= approval_live_84 false)
+  /\ (= approval_live_85 false)
+  /\ (= approval_live_86 false)
+  /\ (= approval_live_87 false)
+  /\ (= approval_live_88 false)
+  /\ (= approval_live_89 false)
+  /\ (= approval_live_90 false)
+  /\ (= approval_live_91 false)
+  /\ (= approval_live_92 false)
+  /\ (= approval_live_93 false)
+  /\ (= approval_live_94 false)
+  /\ (= approval_live_95 false)
+  /\ (= approval_live_96 false)
+  /\ (= approval_live_97 false)
+  /\ (= approval_live_98 false)
+  /\ (= approval_live_99 false)
+  /\ (= approval_live_100 false)
+  /\ (= approval_live_101 false)
+  /\ (= approval_live_102 false)
+  /\ (= approval_live_103 false)
+  /\ (= approval_live_104 false)
+  /\ (= approval_live_105 false)
+  /\ (= approval_live_106 false)
+  /\ (= approval_live_107 false)
+  /\ (= approval_live_108 false)
+  /\ (= approval_live_109 false)
+  /\ (= approval_live_110 false)
+  /\ (= approval_live_111 false)
+  /\ (= approval_live_112 false)
+  /\ (= approval_live_113 false)
+  /\ (= approval_live_114 false)
+  /\ (= approval_live_115 false)
+  /\ (= approval_live_116 false)
+  /\ (= approval_live_117 false)
+  /\ (= approval_live_118 false)
+  /\ (= approval_live_119 false)
+  /\ (= approval_live_120 false)
+  /\ (= approval_live_121 false)
+  /\ (= approval_live_122 false)
+  /\ (= approval_live_123 false)
+  /\ (= approval_live_124 false)
+  /\ (= approval_live_125 false)
+  /\ (= approval_live_126 false)
+  /\ (= approval_live_127 false)
+  /\ (= approval_live_128 false)
+  /\ (= approval_live_129 false)
+  /\ (= approval_live_130 false)
+  /\ (= approval_live_131 false)
+  /\ (= approval_live_132 false)
+  /\ (= approval_live_133 false)
+  /\ (= approval_live_134 false)
+  /\ (= approval_live_135 false)
+  /\ (= approval_live_136 false)
+  /\ (= approval_live_137 false)
+  /\ (= approval_live_138 false)
+  /\ (= approval_live_139 false)
+  /\ (= approval_live_140 false)
+  /\ (= approval_live_141 false)
+  /\ (= approval_live_142 false)
+  /\ (= approval_live_143 false)
+  /\ (= approval_live_144 false)
+  /\ (= approval_live_145 false)
+  /\ (= approval_live_146 false)
+  /\ (= approval_live_147 false)
+  /\ (= approval_live_148 false)
+  /\ (= approval_live_149 false)
 
-[SOLVE] Solving time: 71.0057 seconds
+[SOLVE] Solving time: 77.1244 seconds
 
 SOLVER_RESULT=UNSAFE
 === 08_large_stale_approval | approved_configuration_on_start ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
@@ -3387,13 +3874,13 @@ SOLVER_RESULT=UNSAFE
 [STRUCTURAL] Case 5, guard 25/25
 [STRUCTURAL] Case 5/5 proved
 [STRUCTURAL] SAFE: initiation and 1-step preservation; 226 SMT queries
-[1;92m✔ SAFE: initial state and structural induction at k=1 are proved.[0m
+✔ SAFE: initial state and structural induction at k=1 are proved.
 
-[SOLVE] Solving time: 1.1691 seconds
+[SOLVE] Solving time: 1.1595 seconds
 
 SOLVER_RESULT=SAFE
 === 08_large_stale_approval | resource_capacity ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
@@ -3609,9 +4096,9 @@ SOLVER_RESULT=SAFE
 [STRUCTURAL] Case 5, guard 25/25, row 1/1: full local SMT query
 [STRUCTURAL] Case 5/5 proved
 [STRUCTURAL] SAFE: initiation and 1-step preservation; 401 SMT queries
-[1;92m✔ SAFE: initial state and structural induction at k=1 are proved.[0m
+✔ SAFE: initial state and structural induction at k=1 are proved.
 
-[SOLVE] Solving time: 68.5513 seconds
+[SOLVE] Solving time: 84.0432 seconds
 
 SOLVER_RESULT=SAFE
 SCRIPT_EXIT_CODE=0
@@ -3620,7 +4107,7 @@ SCRIPT_EXIT_CODE=0
 RUNNING: 09_diag_principals20.sh
 ============================================================
 === 09_diag_principals20 | joint_approval_on_start ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
@@ -3635,19 +4122,18 @@ RUNNING: 09_diag_principals20.sh
 [STRUCTURAL] Case 3/5 proved
 [STRUCTURAL] Checking case 4/5
 [STRUCTURAL] Case 4, guard 1/1
-[STRUCTURAL] Case 4, guard 1/1, row 1/1: full local SMT query
 [STRUCTURAL] Case 4/5 proved
 [STRUCTURAL] Checking case 5/5
 [STRUCTURAL] Case 5, guard 1/1
 [STRUCTURAL] Case 5/5 proved
-[STRUCTURAL] SAFE: initiation and 1-step preservation; 14 SMT queries
-[1;92m✔ SAFE: initial state and structural induction at k=1 are proved.[0m
+[STRUCTURAL] SAFE: initiation and 1-step preservation; 13 SMT queries
+✔ SAFE: initial state and structural induction at k=1 are proved.
 
-[SOLVE] Solving time: 0.0378 seconds
+[SOLVE] Solving time: 0.0207 seconds
 
 SOLVER_RESULT=SAFE
 === 09_diag_principals20 | fresh_joint_approval_on_start ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
@@ -3667,13 +4153,13 @@ SOLVER_RESULT=SAFE
 [STRUCTURAL] Case 5, guard 1/1
 [STRUCTURAL] Case 5/5 proved
 [STRUCTURAL] SAFE: initiation and 1-step preservation; 14 SMT queries
-[1;92m✔ SAFE: initial state and structural induction at k=1 are proved.[0m
+✔ SAFE: initial state and structural induction at k=1 are proved.
 
-[SOLVE] Solving time: 0.0137 seconds
+[SOLVE] Solving time: 0.0147 seconds
 
 SOLVER_RESULT=SAFE
 === 09_diag_principals20 | fresh_joint_approval_on_start_decomposed ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
@@ -3693,21 +4179,21 @@ SOLVER_RESULT=SAFE
 [STRUCTURAL] Case 5, guard 1/1
 [STRUCTURAL] Case 5/5 proved
 [STRUCTURAL] SAFE: initiation and 1-step preservation; 14 SMT queries
-[1;92m✔ SAFE: initial state and structural induction at k=1 are proved.[0m
+✔ SAFE: initial state and structural induction at k=1 are proved.
 
-[SOLVE] Solving time: 0.0144 seconds
+[SOLVE] Solving time: 0.0170 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
 SOLVER_RESULT=SAFE
 === 09_diag_principals20 | approved_configuration_on_start ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
@@ -3727,13 +4213,13 @@ SOLVER_RESULT=SAFE
 [STRUCTURAL] Case 5, guard 1/1
 [STRUCTURAL] Case 5/5 proved
 [STRUCTURAL] SAFE: initiation and 1-step preservation; 10 SMT queries
-[1;92m✔ SAFE: initial state and structural induction at k=1 are proved.[0m
+✔ SAFE: initial state and structural induction at k=1 are proved.
 
-[SOLVE] Solving time: 0.0092 seconds
+[SOLVE] Solving time: 0.0110 seconds
 
 SOLVER_RESULT=SAFE
 === 09_diag_principals20 | resource_capacity ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
@@ -3757,9 +4243,9 @@ SOLVER_RESULT=SAFE
 [STRUCTURAL] Case 5, guard 1/1, row 1/1: reduced SMT query
 [STRUCTURAL] Case 5/5 proved
 [STRUCTURAL] SAFE: initiation and 1-step preservation; 17 SMT queries
-[1;92m✔ SAFE: initial state and structural induction at k=1 are proved.[0m
+✔ SAFE: initial state and structural induction at k=1 are proved.
 
-[SOLVE] Solving time: 0.0226 seconds
+[SOLVE] Solving time: 0.0350 seconds
 
 SOLVER_RESULT=SAFE
 SCRIPT_EXIT_CODE=0
@@ -3768,7 +4254,7 @@ SCRIPT_EXIT_CODE=0
 RUNNING: 10_diag_configurations12.sh
 ============================================================
 === 10_diag_configurations12 | joint_approval_on_start ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
@@ -3783,19 +4269,18 @@ RUNNING: 10_diag_configurations12.sh
 [STRUCTURAL] Case 3/5 proved
 [STRUCTURAL] Checking case 4/5
 [STRUCTURAL] Case 4, guard 1/1
-[STRUCTURAL] Case 4, guard 1/1, row 1/1: full local SMT query
 [STRUCTURAL] Case 4/5 proved
 [STRUCTURAL] Checking case 5/5
 [STRUCTURAL] Case 5, guard 1/1
 [STRUCTURAL] Case 5/5 proved
-[STRUCTURAL] SAFE: initiation and 1-step preservation; 14 SMT queries
-[1;92m✔ SAFE: initial state and structural induction at k=1 are proved.[0m
+[STRUCTURAL] SAFE: initiation and 1-step preservation; 13 SMT queries
+✔ SAFE: initial state and structural induction at k=1 are proved.
 
-[SOLVE] Solving time: 0.0358 seconds
+[SOLVE] Solving time: 0.0400 seconds
 
 SOLVER_RESULT=SAFE
 === 10_diag_configurations12 | fresh_joint_approval_on_start ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
@@ -3815,13 +4300,13 @@ SOLVER_RESULT=SAFE
 [STRUCTURAL] Case 5, guard 1/1
 [STRUCTURAL] Case 5/5 proved
 [STRUCTURAL] SAFE: initiation and 1-step preservation; 14 SMT queries
-[1;92m✔ SAFE: initial state and structural induction at k=1 are proved.[0m
+✔ SAFE: initial state and structural induction at k=1 are proved.
 
-[SOLVE] Solving time: 0.0128 seconds
+[SOLVE] Solving time: 0.0175 seconds
 
 SOLVER_RESULT=SAFE
 === 10_diag_configurations12 | fresh_joint_approval_on_start_decomposed ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
@@ -3841,21 +4326,21 @@ SOLVER_RESULT=SAFE
 [STRUCTURAL] Case 5, guard 1/1
 [STRUCTURAL] Case 5/5 proved
 [STRUCTURAL] SAFE: initiation and 1-step preservation; 14 SMT queries
-[1;92m✔ SAFE: initial state and structural induction at k=1 are proved.[0m
+✔ SAFE: initial state and structural induction at k=1 are proved.
 
-[SOLVE] Solving time: 0.0133 seconds
+[SOLVE] Solving time: 0.0215 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
-[SOLVE] Solving time: 0.0000 seconds
+[SOLVE] Solving time: 0.0001 seconds
 
 SOLVER_RESULT=SAFE
 === 10_diag_configurations12 | approved_configuration_on_start ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
@@ -3875,13 +4360,13 @@ SOLVER_RESULT=SAFE
 [STRUCTURAL] Case 5, guard 1/1
 [STRUCTURAL] Case 5/5 proved
 [STRUCTURAL] SAFE: initiation and 1-step preservation; 10 SMT queries
-[1;92m✔ SAFE: initial state and structural induction at k=1 are proved.[0m
+✔ SAFE: initial state and structural induction at k=1 are proved.
 
-[SOLVE] Solving time: 0.0103 seconds
+[SOLVE] Solving time: 0.0133 seconds
 
 SOLVER_RESULT=SAFE
 === 10_diag_configurations12 | resource_capacity ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
@@ -3905,9 +4390,9 @@ SOLVER_RESULT=SAFE
 [STRUCTURAL] Case 5, guard 1/1, row 1/1: reduced SMT query
 [STRUCTURAL] Case 5/5 proved
 [STRUCTURAL] SAFE: initiation and 1-step preservation; 17 SMT queries
-[1;92m✔ SAFE: initial state and structural induction at k=1 are proved.[0m
+✔ SAFE: initial state and structural induction at k=1 are proved.
 
-[SOLVE] Solving time: 0.0252 seconds
+[SOLVE] Solving time: 0.0339 seconds
 
 SOLVER_RESULT=SAFE
 SCRIPT_EXIT_CODE=0
@@ -3916,7 +4401,7 @@ SCRIPT_EXIT_CODE=0
 RUNNING: 11_diag_approval_slots24.sh
 ============================================================
 === 11_diag_approval_slots24 | joint_approval_on_start ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
@@ -3931,19 +4416,18 @@ RUNNING: 11_diag_approval_slots24.sh
 [STRUCTURAL] Case 3/5 proved
 [STRUCTURAL] Checking case 4/5
 [STRUCTURAL] Case 4, guard 1/1
-[STRUCTURAL] Case 4, guard 1/1, row 1/1: full local SMT query
 [STRUCTURAL] Case 4/5 proved
 [STRUCTURAL] Checking case 5/5
 [STRUCTURAL] Case 5, guard 1/1
 [STRUCTURAL] Case 5/5 proved
-[STRUCTURAL] SAFE: initiation and 1-step preservation; 34 SMT queries
-[1;92m✔ SAFE: initial state and structural induction at k=1 are proved.[0m
+[STRUCTURAL] SAFE: initiation and 1-step preservation; 33 SMT queries
+✔ SAFE: initial state and structural induction at k=1 are proved.
 
-[SOLVE] Solving time: 0.1009 seconds
+[SOLVE] Solving time: 0.0602 seconds
 
 SOLVER_RESULT=SAFE
 === 11_diag_approval_slots24 | fresh_joint_approval_on_start ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
@@ -3963,13 +4447,13 @@ SOLVER_RESULT=SAFE
 [STRUCTURAL] Case 5, guard 1/1
 [STRUCTURAL] Case 5/5 proved
 [STRUCTURAL] SAFE: initiation and 1-step preservation; 34 SMT queries
-[1;92m✔ SAFE: initial state and structural induction at k=1 are proved.[0m
+✔ SAFE: initial state and structural induction at k=1 are proved.
 
-[SOLVE] Solving time: 0.0387 seconds
+[SOLVE] Solving time: 0.0473 seconds
 
 SOLVER_RESULT=SAFE
 === 11_diag_approval_slots24 | fresh_joint_approval_on_start_decomposed ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
@@ -3989,21 +4473,21 @@ SOLVER_RESULT=SAFE
 [STRUCTURAL] Case 5, guard 1/1
 [STRUCTURAL] Case 5/5 proved
 [STRUCTURAL] SAFE: initiation and 1-step preservation; 34 SMT queries
-[1;92m✔ SAFE: initial state and structural induction at k=1 are proved.[0m
+✔ SAFE: initial state and structural induction at k=1 are proved.
 
-[SOLVE] Solving time: 0.0455 seconds
+[SOLVE] Solving time: 0.0630 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
-[SOLVE] Solving time: 0.0000 seconds
+[SOLVE] Solving time: 0.0001 seconds
 
 SOLVER_RESULT=SAFE
 === 11_diag_approval_slots24 | approved_configuration_on_start ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
@@ -4023,13 +4507,13 @@ SOLVER_RESULT=SAFE
 [STRUCTURAL] Case 5, guard 1/1
 [STRUCTURAL] Case 5/5 proved
 [STRUCTURAL] SAFE: initiation and 1-step preservation; 10 SMT queries
-[1;92m✔ SAFE: initial state and structural induction at k=1 are proved.[0m
+✔ SAFE: initial state and structural induction at k=1 are proved.
 
-[SOLVE] Solving time: 0.0245 seconds
+[SOLVE] Solving time: 0.0274 seconds
 
 SOLVER_RESULT=SAFE
 === 11_diag_approval_slots24 | resource_capacity ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
@@ -4053,9 +4537,9 @@ SOLVER_RESULT=SAFE
 [STRUCTURAL] Case 5, guard 1/1, row 1/1: reduced SMT query
 [STRUCTURAL] Case 5/5 proved
 [STRUCTURAL] SAFE: initiation and 1-step preservation; 17 SMT queries
-[1;92m✔ SAFE: initial state and structural induction at k=1 are proved.[0m
+✔ SAFE: initial state and structural induction at k=1 are proved.
 
-[SOLVE] Solving time: 0.0510 seconds
+[SOLVE] Solving time: 0.0658 seconds
 
 SOLVER_RESULT=SAFE
 SCRIPT_EXIT_CODE=0
@@ -4064,7 +4548,7 @@ SCRIPT_EXIT_CODE=0
 RUNNING: 12_diag_training_runs8.sh
 ============================================================
 === 12_diag_training_runs8 | joint_approval_on_start ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
@@ -4093,21 +4577,13 @@ RUNNING: 12_diag_training_runs8.sh
 [STRUCTURAL] Case 3/5 proved
 [STRUCTURAL] Checking case 4/5
 [STRUCTURAL] Case 4, guard 1/8
-[STRUCTURAL] Case 4, guard 1/8, row 1/8: reduced SMT query
 [STRUCTURAL] Case 4, guard 2/8
-[STRUCTURAL] Case 4, guard 2/8, row 2/8: reduced SMT query
 [STRUCTURAL] Case 4, guard 3/8
-[STRUCTURAL] Case 4, guard 3/8, row 3/8: reduced SMT query
 [STRUCTURAL] Case 4, guard 4/8
-[STRUCTURAL] Case 4, guard 4/8, row 4/8: reduced SMT query
 [STRUCTURAL] Case 4, guard 5/8
-[STRUCTURAL] Case 4, guard 5/8, row 5/8: reduced SMT query
 [STRUCTURAL] Case 4, guard 6/8
-[STRUCTURAL] Case 4, guard 6/8, row 6/8: reduced SMT query
 [STRUCTURAL] Case 4, guard 7/8
-[STRUCTURAL] Case 4, guard 7/8, row 7/8: reduced SMT query
 [STRUCTURAL] Case 4, guard 8/8
-[STRUCTURAL] Case 4, guard 8/8, row 8/8: reduced SMT query
 [STRUCTURAL] Case 4/5 proved
 [STRUCTURAL] Checking case 5/5
 [STRUCTURAL] Case 5, guard 1/8
@@ -4119,14 +4595,14 @@ RUNNING: 12_diag_training_runs8.sh
 [STRUCTURAL] Case 5, guard 7/8
 [STRUCTURAL] Case 5, guard 8/8
 [STRUCTURAL] Case 5/5 proved
-[STRUCTURAL] SAFE: initiation and 1-step preservation; 105 SMT queries
-[1;92m✔ SAFE: initial state and structural induction at k=1 are proved.[0m
+[STRUCTURAL] SAFE: initiation and 1-step preservation; 97 SMT queries
+✔ SAFE: initial state and structural induction at k=1 are proved.
 
-[SOLVE] Solving time: 1.0885 seconds
+[SOLVE] Solving time: 0.3401 seconds
 
 SOLVER_RESULT=SAFE
 === 12_diag_training_runs8 | fresh_joint_approval_on_start ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
@@ -4174,13 +4650,13 @@ SOLVER_RESULT=SAFE
 [STRUCTURAL] Case 5, guard 8/8
 [STRUCTURAL] Case 5/5 proved
 [STRUCTURAL] SAFE: initiation and 1-step preservation; 105 SMT queries
-[1;92m✔ SAFE: initial state and structural induction at k=1 are proved.[0m
+✔ SAFE: initial state and structural induction at k=1 are proved.
 
-[SOLVE] Solving time: 0.2434 seconds
+[SOLVE] Solving time: 0.3355 seconds
 
 SOLVER_RESULT=SAFE
 === 12_diag_training_runs8 | fresh_joint_approval_on_start_decomposed ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
@@ -4228,133 +4704,133 @@ SOLVER_RESULT=SAFE
 [STRUCTURAL] Case 5, guard 8/8
 [STRUCTURAL] Case 5/5 proved
 [STRUCTURAL] SAFE: initiation and 1-step preservation; 105 SMT queries
-[1;92m✔ SAFE: initial state and structural induction at k=1 are proved.[0m
+✔ SAFE: initial state and structural induction at k=1 are proved.
 
-[SOLVE] Solving time: 0.2886 seconds
+[SOLVE] Solving time: 0.4601 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
+
+[SOLVE] Solving time: 0.0001 seconds
+
+Verifying using BMC and k-induction ...
+[LEMMAS] Manual invariant candidates (not yet certified)
+[LEMMAS] Retained 6 candidates; removed 0.
+[K-IND] first k=1, increment=1, maximum k=1
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
-
-[SOLVE] Solving time: 0.0000 seconds
-
-[1mVerifying using BMC and k-induction ...[0m
-[LEMMAS] Manual invariant candidates (not yet certified)
-[LEMMAS] Retained 6 candidates; removed 0.
-[K-IND] first k=1, increment=1, maximum k=1
-[1;92m✔ SAFE: covered by the certified structural proof.[0m
+✔ SAFE: covered by the certified structural proof.
 
 [SOLVE] Solving time: 0.0000 seconds
 
 SOLVER_RESULT=SAFE
 === 12_diag_training_runs8 | approved_configuration_on_start ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
@@ -4402,13 +4878,13 @@ SOLVER_RESULT=SAFE
 [STRUCTURAL] Case 5, guard 8/8
 [STRUCTURAL] Case 5/5 proved
 [STRUCTURAL] SAFE: initiation and 1-step preservation; 73 SMT queries
-[1;92m✔ SAFE: initial state and structural induction at k=1 are proved.[0m
+✔ SAFE: initial state and structural induction at k=1 are proved.
 
-[SOLVE] Solving time: 0.0664 seconds
+[SOLVE] Solving time: 0.0805 seconds
 
 SOLVER_RESULT=SAFE
 === 12_diag_training_runs8 | resource_capacity ===
-[1mVerifying using BMC and k-induction ...[0m
+Verifying using BMC and k-induction ...
 [LEMMAS] Manual invariant candidates (not yet certified)
 [LEMMAS] Retained 6 candidates; removed 0.
 [K-IND] first k=1, increment=1, maximum k=1
@@ -4488,9 +4964,9 @@ SOLVER_RESULT=SAFE
 [STRUCTURAL] Case 5, guard 8/8, row 1/1: full local SMT query
 [STRUCTURAL] Case 5/5 proved
 [STRUCTURAL] SAFE: initiation and 1-step preservation; 129 SMT queries
-[1;92m✔ SAFE: initial state and structural induction at k=1 are proved.[0m
+✔ SAFE: initial state and structural induction at k=1 are proved.
 
-[SOLVE] Solving time: 0.8883 seconds
+[SOLVE] Solving time: 1.3155 seconds
 
 SOLVER_RESULT=SAFE
 SCRIPT_EXIT_CODE=0

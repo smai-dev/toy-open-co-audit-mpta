@@ -196,7 +196,54 @@ class StructuralInduction:
         if kind in (Kind.EQUAL, Kind.DISTINCT) and not self.free(term):
             return self.simplify(term) == self.s.mkFalse()
         return False
+    def disjunction_implies(self, source, target):
+        """
+        Sufficient structural implication between disjunctions
+        of conjunctions.
 
+        Let:
+
+            A ≜ ⋁ᵢ (⋀ₖ Aᵢₖ)
+            B ≜ ⋁ⱼ (⋀ₗ Bⱼₗ)
+
+        If:
+
+            ∀i ∃j : Conjuncts(Bⱼ) ⊆ Conjuncts(Aᵢ)
+
+        Then:
+
+            A ⇒ B
+
+        Failure to establish subsumption does not imply
+        that the implication is false.
+        """
+
+        if source == target:
+            return True
+
+        if source.getKind() != Kind.OR:
+            return False
+
+        if target.getKind() != Kind.OR:
+            return False
+
+        target_rows = [
+            frozenset(conjuncts(row))
+            for row in target
+        ]
+
+        for row in source:
+
+            source_atoms = frozenset(conjuncts(row))
+
+            if not any(
+                target_atoms <= source_atoms
+                for target_atoms in target_rows
+            ):
+                return False
+
+        return True
+    
     def known_true(self, term, known):
         """Sufficient propositional checks over established conjuncts."""
         if term in known or term == self.s.mkTrue():
@@ -205,7 +252,21 @@ class StructuralInduction:
         if kind == Kind.AND:
             return all(self.known_true(t, known) for t in term)
         if kind == Kind.OR:
-            return any(self.known_true(t, known) for t in term)
+
+            # Structural disjunction subsumption:
+            #
+            # A ∈ Known ∧ (A ⇒ term)
+            # establishes Known ⇒ term.
+
+            for premise in known:
+                if premise.getKind() == Kind.OR:
+                    if self.disjunction_implies(premise, term):
+                        return True
+
+            return any(
+                self.known_true(t, known)
+                for t in term
+            )
         if kind == Kind.IMPLIES:
             return (self.known_false(term[0], known) or
                     self.known_true(term[1], known | set(conjuncts(term[0]))))
@@ -214,6 +275,8 @@ class StructuralInduction:
         if kind in (Kind.EQUAL, Kind.DISTINCT) and not self.free(term):
             return self.simplify(term) == self.s.mkTrue()
         return False
+
+
 
     def prove_local(self, guard, row, after):
         """Discharge frame-reduced obligations without full-formula rewriting.

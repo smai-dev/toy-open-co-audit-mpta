@@ -26,7 +26,7 @@ for script in "${scripts[@]}"; do
         bash "$script"
         # A nonzero exit status may represent an ordinary UNSAFE result.
         echo "SCRIPT_EXIT_CODE=$?"
-    } 2>&1 | tee -a "$OUTPUT" || exit 1
+    } 2>&1 | tee >(sed -u -E 's/\x1B\[[0-9;]*m//g' >> "$OUTPUT")
 done
 
 # Associate each SOLVER_RESULT with its configuration/property header.
